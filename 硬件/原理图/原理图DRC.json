@@ -1,0 +1,68 @@
+[
+  {
+    "type": "warn",
+    "rule": "ATTRMATCHCODE",
+    "primitives": [
+      {
+        "primitiveId": "20fe0b15b8188d98",
+        "sheet": "c254e7d11f1902d5",
+        "name": "Q1($3I670)"
+      },
+      {
+        "primitiveId": "ae23f0760da0aece",
+        "sheet": "c254e7d11f1902d5",
+        "name": "L10($3I671)"
+      },
+      {
+        "primitiveId": "cc28fb18be26d276",
+        "sheet": "16c52b182f1bb49e",
+        "name": "U48($7I631)"
+      },
+      {
+        "primitiveId": "35115c1b99296a6d",
+        "sheet": "16c52b182f1bb49e",
+        "name": "U49($7I632)"
+      },
+      {
+        "primitiveId": "2e8f868e76b6b34d",
+        "sheet": "16c52b182f1bb49e",
+        "name": "U50($7I633)"
+      },
+      {
+        "primitiveId": "7b5ba0adda570b19",
+        "sheet": "16c52b182f1bb49e",
+        "name": "U51($7I634)"
+      },
+      {
+        "primitiveId": "5f6f23732ee3d97e",
+        "sheet": "16c52b182f1bb49e",
+        "name": "U52($7I635)"
+      },
+      {
+        "primitiveId": "74c53066ae6f7a5b",
+        "sheet": "16c52b182f1bb49e",
+        "name": "U54($7I636)"
+      },
+      {
+        "primitiveId": "28f70fcb3c119732",
+        "sheet": "d77ff82944480061",
+        "name": "Q2($2I157)"
+      },
+      {
+        "primitiveId": "619b5e4727fb4e3e",
+        "sheet": "d77ff82944480061",
+        "name": "U3($2I158)"
+      },
+      {
+        "primitiveId": "511ad18c28fa77e6",
+        "sheet": "5cbc1fe9564dc1f4",
+        "name": "Q3($9I25)"
+      },
+      {
+        "primitiveId": "c93985dbf004f154",
+        "sheet": "5cbc1fe9564dc1f4",
+        "name": "Q4($9I26)"
+      }
+    ]
+  }
+]

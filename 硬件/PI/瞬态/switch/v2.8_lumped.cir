@@ -1,0 +1,44 @@
+TI U53 model / v2.8 / lumped / U14 endpoint
+.include TPS63061_TRANS.lib
+Vsys vin 0 PWL(0 0 100u 0 120u 5.52)
+XU53 sw1 vin aux en 0 0 0 pg out out sw2 TPS63061_TRANS
+L21 sw1 sw2 1u Rser=27m
+C144 aux 0 100n
+C136 vin 0 10u
+C137 vin 0 10u
+C49 vin 0 10u
+C139 out 0 5.5u Rser=20m
+C140 out 0 5.5u Rser=20m
+C141 out 0 5.5u Rser=20m
+C142 out 0 5.5u Rser=20m
+Ven en 0 PWL(0 0 180u 0 190u 3.3)
+Vp pull 0 3.3
+R74 pull pg 1Meg
+R73 en 0 100k
+Vgate gate 0 PWL(0 0 900u 0 920u 1)
+BU54 out p5 I=V(gate)*min(table(V(out,p5),0,0,0.03,0.0001,0.04,0.1,0.057,0.2,0.08,0.3,0.13,0.5,0.24,1),table(V(p5),0,.25,.95,.25,5,1.3))
+Rpath p5 src5 9.15m
+R244 src5 tap5 20.2m
+
+Rin tap5 0 670k
+Bin tap5 0 I=10u*limit(V(tap5),0,1)
+R213 tap5 cmp5 1960
+R214 cmp5 0 232
+Ctotal tap5 0 93.16u Rser=35m
+R8 tap5 u8 25m
+R14 tap5 u14 200m
+Vcmd cmd 0 PULSE(0 0 2850u 100n 100n 200u 5m)
+Bco u14 0 I=V(cmd)*limit(V(u14)/3,0,1)
+Bpm u8 0 I=300m*limit(V(u8)/3,0,1)
+.tran 0 3100u 0 20n
+.options trtol=2 threads=1 plotwinsize=0 measdgt=12
+.save V(out) V(tap5) V(u8) V(u14) I(R244)
+.meas tran pg_start WHEN V(tap5)=4.8361 RISE=1
+.meas tran pg_low MIN V(tap5) FROM=2850u TO=3050u
+.meas tran gas_low MIN V(u14) FROM=2850u TO=3050u
+.meas tran sps_low MIN V(u8) FROM=2850u TO=3050u
+.meas tran gas_high MAX V(u14) FROM=2850u TO=3100u
+.meas tran peak MAX I(R244) FROM=900u TO=3100u
+.meas tran current AVG I(R244) FROM=2850u TO=3050u
+.meas tran peak_pre MAX V(out) FROM=180u TO=900u
+.end

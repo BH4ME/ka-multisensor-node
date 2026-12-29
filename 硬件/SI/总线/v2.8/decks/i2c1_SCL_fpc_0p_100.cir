@@ -1,0 +1,13 @@
+i2c1_SCL_fpc_0p_100 v2.8
+Vcc supply 0 3.3
+Rpull supply x 2700.0
+Cmain x 0 65.88040699999999p
+Rgauge x gauge 150.0
+Cgauge gauge 0 13.740161p
+Vgate gate 0 PULSE(3.3 0 100n 1n 1n 5000.0n 10500.0n)
+Sdrive x 0 gate 0 low
+.model low SW(Ron=30 Roff=1e12 Vt=1.65 Vh=.01)
+.save time v(x) v(gauge)
+.options reltol=.0001 method=trap
+.tran 2n 5900.0n 0 2n
+.end

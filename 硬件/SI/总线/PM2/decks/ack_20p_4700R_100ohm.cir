@@ -1,0 +1,14 @@
+ack_20p_4700R_100ohm PM2
+Vcc supply 0 3.3
+Rpull supply x 1714.864864864865
+Cmain x 0 85.23275799999999p
+R6 x gauge 150.0
+Cgauge gauge 0 13.959166p
+Vlow low 0 0
+Vgate gate 0 PULSE(0 3.3 100n 1n 1n 5u 10u)
+Sdrive gauge low gate 0 ack
+.model ack SW(Ron=100 Roff=1e12 Vt=1.65 Vh=.01)
+.save time v(x) v(gauge)
+.options reltol=.0001 method=trap
+.tran 1n 2200n 0 1n
+.end

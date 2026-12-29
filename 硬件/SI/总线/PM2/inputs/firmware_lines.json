@@ -1,0 +1,66 @@
+{
+  "stm32u073_peripherals.c": {
+    "sha256": "7dbaa0d70c2cd8673f8a59e41fb51d0091b6be482fb1568eba0be4543fd3656c",
+    "lines": {
+      "51": "clk.SYSCLKSource = RCC_SYSCLKSOURCE_HSI;",
+      "52": "clk.AHBCLKDivider = RCC_SYSCLK_DIV1;",
+      "53": "clk.APB1CLKDivider = RCC_HCLK_DIV1;",
+      "101": "init.Speed = GPIO_SPEED_FREQ_LOW;",
+      "118": "init.Speed = GPIO_SPEED_FREQ_LOW;",
+      "150": "init.Speed = GPIO_SPEED_FREQ_LOW;",
+      "167": "i2c->Init.Timing = instance == I2C1 ? KA_I2C1_TIMING : KA_I2C2_TIMING;",
+      "196": "hspi1.Init.CLKPolarity = SPI_POLARITY_LOW;",
+      "197": "hspi1.Init.CLKPhase = SPI_PHASE_1EDGE;",
+      "199": "hspi1.Init.BaudRatePrescaler = SPI_BAUDRATEPRESCALER_4;",
+      "211": "static void init_uart_common(UART_HandleTypeDef *uart,",
+      "235": "init_uart_common(&huart1, USART1, 115200u, UART_WORDLENGTH_8B,",
+      "236": "UART_PARITY_NONE);",
+      "241": "init_uart_common(&huart2, USART2, 115200u, UART_WORDLENGTH_8B,",
+      "242": "UART_PARITY_NONE);",
+      "247": "init_uart_common(&huart3, USART3, 9600u, UART_WORDLENGTH_9B,",
+      "248": "UART_PARITY_EVEN);",
+      "253": "init_uart_common(&huart4, USART4, 9600u, UART_WORDLENGTH_8B,",
+      "254": "UART_PARITY_NONE);"
+    }
+  },
+  "system_stm32u0xx.c": {
+    "sha256": "72c4c82a4490c6ea228590c152603002da6ebe7ab30529b4087e3240523cfe23",
+    "lines": {
+      "84": "#if !defined  (HSI_VALUE)",
+      "85": "#define HSI_VALUE    (16000000UL)    /*!< Value of the Internal oscillator in Hz*/",
+      "86": "#endif /* HSI_VALUE */",
+      "225": "*           - If SYSCLK source is HSI, SystemCoreClock will contain the HSI_VALUE(**)",
+      "230": "*             or HSI_VALUE(*) or MSI_VALUE(*) multiplied/divided by the PLL factors.",
+      "236": "*         (**) HSI_VALUE is a constant defined in stm32u0xx_hal.h file (default value",
+      "281": "SystemCoreClock = HSI_VALUE;",
+      "297": "/* PLL_VCO = (HSE_VALUE or HSI_VALUE or MSI_VALUE/ PLLM) * PLLN",
+      "310": "pllvco = (HSI_VALUE / pllm);"
+    }
+  },
+  "stm32u073_schematic_contract.h": {
+    "sha256": "97257ed42b3be866632a316d2d08866a9f223ee2935f43136f65e8b9dc2871d5",
+    "lines": {
+      "19": "#define KA_I2C1_TIMING 0x30511315u",
+      "20": "#define KA_I2C2_TIMING 0x30511315u"
+    }
+  },
+  "stm32u073_board.c": {
+    "sha256": "97000fc938d318bf8337d83080022c30a1b03908a99aedea3d731461a5b8ac13",
+    "lines": {
+      "331": "pins.Speed = GPIO_SPEED_FREQ_LOW;",
+      "513": "case NODE_UART_PARITY_NONE:",
+      "514": "parity = UART_PARITY_NONE;",
+      "516": "case NODE_UART_PARITY_EVEN:",
+      "517": "parity = UART_PARITY_EVEN;",
+      "519": "case NODE_UART_PARITY_ODD:",
+      "520": "parity = UART_PARITY_ODD;",
+      "533": "word_length = config->parity == NODE_UART_PARITY_NONE",
+      "538": "if (config->parity != NODE_UART_PARITY_NONE) {",
+      "545": "if (config->parity != NODE_UART_PARITY_NONE) {",
+      "1523": "init.Speed = GPIO_SPEED_FREQ_LOW;",
+      "1545": "init.Speed = GPIO_SPEED_FREQ_LOW;",
+      "1574": "init.Speed = GPIO_SPEED_FREQ_LOW;",
+      "1600": "init.Speed = GPIO_SPEED_FREQ_LOW;"
+    }
+  }
+}

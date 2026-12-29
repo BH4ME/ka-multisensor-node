@@ -1,0 +1,22 @@
+usb_B_1m_36R_4ns_0.3p | KA 2S SI
+* 12 Mbit/s FS device to host, differential pair by odd-mode half lines
+Vs supply 0 3.3
+Rpup dp supply 1500
+Vp srcp 0 PULSE(0 3.3 10n 5.0n 5.0n 78.33333333333333n 166.66666666666666n)
+Vn srcn 0 PULSE(3.3 0 10n 5.0n 5.0n 78.33333333333333n 166.66666666666666n)
+Rp srcp dp 36
+Tlinep dp 0 cnp 0 z0=43.0878 td=339.595481p
+Cstubp cnp 0 3.318472p
+Tcablep cnp 0 hostp 0 z0=45 td=5n
+Rhostp hostp 0 15k
+Chostp hostp 0 5p
+Rn srcn dn 36
+Tlinen dn 0 cnn 0 z0=43.0878 td=339.595481p
+Cstubn cnn 0 3.318472p
+Tcablen cnn 0 hostn 0 z0=45 td=5n
+Rhostn hostn 0 15k
+Chostn hostn 0 5p
+.save time v(hostp) v(hostn) v(cnp) v(cnn)
+.options reltol=0.0001 method=trap
+.tran 0.04n 202n 0 0.04n
+.end

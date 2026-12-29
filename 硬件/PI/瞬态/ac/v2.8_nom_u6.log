@@ -1,0 +1,92 @@
+LTspice 26.2.1 for Windows
+Circuit: .\PM3_nom_u6.cir
+Start Time: Sun Dec 13 20:50:47 2026
+Options:plotwinsize=0 threads=1 measdgt=12 reltol=.0002
+solver = Normal
+Maximum thread count: 1
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.0002
+C35: Increased Cpar to 7e-12
+C53: Increased Cpar to 7e-12
+C54: Increased Cpar to 7e-12
+C55: Increased Cpar to 7e-12
+C56: Increased Cpar to 7e-12
+C57: Increased Cpar to 8e-14
+C65: Increased Cpar to 7e-12
+C118: Increased Cpar to 7e-12
+C119: Increased Cpar to 7e-12
+C52: Increased Cpar to 7e-12
+C127: Increased Cpar to 7e-12
+C128: Increased Cpar to 7e-12
+C49: Increased Cpar to 7e-12
+C136: Increased Cpar to 7e-12
+C137: Increased Cpar to 7e-12
+C121: Increased Cpar to 1.54e-11
+C122: Increased Cpar to 1.54e-11
+C123: Increased Cpar to 1.54e-11
+C124: Increased Cpar to 1.54e-11
+C88: Increased Cpar to 3.29e-12
+C92: Increased Cpar to 3.29e-12
+C87: Increased Cpar to 7e-12
+C13: Increased Cpar to 8e-14
+C28: Increased Cpar to 8e-14
+C29: Increased Cpar to 8e-14
+C30: Increased Cpar to 8e-14
+C32: Increased Cpar to 8e-14
+C33: Increased Cpar to 7e-13
+C85: Increased Cpar to 8e-14
+C156: Increased Cpar to 7e-12
+C4: Increased Cpar to 8e-14
+C5: Increased Cpar to 8e-14
+C6: Increased Cpar to 8e-14
+C7: Increased Cpar to 8e-14
+C36: Increased Cpar to 7e-13
+C62: Increased Cpar to 3.29e-12
+C67: Increased Cpar to 8e-14
+C68: Increased Cpar to 8e-14
+C69: Increased Cpar to 8e-14
+C70: Increased Cpar to 8e-14
+C71: Increased Cpar to 8e-14
+C72: Increased Cpar to 8e-14
+C16: Increased Cpar to 8e-14
+C145: Increased Cpar to 8e-14
+C146: Increased Cpar to 8e-14
+C147: Increased Cpar to 8e-14
+C149: Increased Cpar to 8e-14
+C154: Increased Cpar to 8e-14
+C139: Increased Cpar to 1.54e-11
+C140: Increased Cpar to 1.54e-11
+C141: Increased Cpar to 1.54e-11
+C142: Increased Cpar to 1.54e-11
+C22: Increased Cpar to 3.29e-12
+C23: Increased Cpar to 3.29e-12
+C24: Increased Cpar to 3.29e-12
+C25: Increased Cpar to 3.29e-12
+C26: Increased Cpar to 8e-14
+C27: Increased Cpar to 3.29e-12
+Cx8: Increased Cpar to 1e-14
+Cx14: Increased Cpar to 1e-14
+Cx17: Increased Cpar to 1e-14
+Cx19: Increased Cpar to 1e-14
+Cx24: Increased Cpar to 1e-14
+C130: Increased Cpar to 1.54e-11
+C131: Increased Cpar to 1.54e-11
+C132: Increased Cpar to 1.54e-11
+C133: Increased Cpar to 1.54e-11
+C73: Increased Cpar to 8e-14
+C74: Increased Cpar to 8e-14
+C90: Increased Cpar to 3.29e-12
+C89: Increased Cpar to 7e-12
+C12: Increased Cpar to 8e-14
+C15: Increased Cpar to 8e-14
+C157: Increased Cpar to 1.54e-12
+C91: Increased Cpar to 7e-12
+C31: Increased Cpar to 8e-14
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+.\PM3_nom_u6.cir
+
+Total elapsed time: 0.067 seconds.

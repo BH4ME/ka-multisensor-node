@@ -1,0 +1,14 @@
+uart4_NO2_RX_0p_30R_8ns v2.8
+Vsrc src 0 PULSE(0 3.3 5n 10.0n 10.0n 104156.66666666667n 208333.33333333334n)
+Rsrc src tx 30
+T1 tx 0 sa 0 z0=48.358771 td=465.171904p
+T2 sb 0 rx 0 z0=48.053512 td=395.674688p
+Csa sa 0 8.5p
+Rsw sa sb 30
+Csb sb 0 8.5p
+Cin rx 0 7p
+Rleak rx 0 10meg
+.save time v(rx)
+.options reltol=.0001 method=trap
+.tran 0.04n 160n 0 0.04n
+.end

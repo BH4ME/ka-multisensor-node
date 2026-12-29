@@ -1,0 +1,2 @@
+﻿Sensor Node Console v2.8 Disconnected, Serial USB, 115200 MQTT default: localhost
+WS302 Reader v2.8 Demo OK 0.000 m/s 0 deg

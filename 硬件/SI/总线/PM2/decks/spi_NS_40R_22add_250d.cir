@@ -1,0 +1,12 @@
+spi_NS_40R_22add_250d PM2
+Vdrv src 0 PULSE(0 3.3 2n 31.25n 31.25n 93.75n 250.0n)
+Rdrv src tx 62
+Tline tx 0 rx 0 z0=51.901413 td=391.833929p
+Vcc sup 0 3.3
+R24 sup rx 10000
+Cinput rx 0 8.3p
+Ri rx 0 10meg
+.save time v(rx) v(tx)
+.options reltol=.0001 method=trap
+.tran 0.02n 180.0n 0 0.02n
+.end

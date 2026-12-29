@@ -1,0 +1,67 @@
+TI U53 model / PM2 / step / U14 endpoint
+.include TPS63061_TRANS.lib
+Vsys vin 0 PWL(0 0 100u 0 120u 5.52)
+XU53 sw1 vin aux en 0 0 0 pg out out sw2 TPS63061_TRANS
+L21 sw1 sw2 1u Rser=27m
+C144 aux 0 100n
+C136 vin 0 10u
+C137 vin 0 10u
+C49 vin 0 10u
+C139 out 0 5.5u Rser=20m
+C140 out 0 5.5u Rser=20m
+C141 out 0 5.5u Rser=20m
+C142 out 0 5.5u Rser=20m
+Ven en 0 PWL(0 0 180u 0 190u 3.3)
+Vp pull 0 3.3
+R74 pull pg 1Meg
+R73 en 0 100k
+Vgate gate 0 PWL(0 0 900u 0 920u 1)
+BU54 out p5 I=V(gate)*min(table(V(out,p5),0,0,0.03,0.0001,0.04,0.1,0.057,0.2,0.08,0.3,0.13,0.5,0.24,1),table(V(p5),0,.25,.95,.25,5,1.3))
+Rpath p5 src5 9.15m
+R244 src5 tap5 20.2m
+Cu54 tap5 0 0.5n Rser=80m
+Rin tap5 0 670k
+Bin tap5 0 I=10u*limit(V(tap5),0,1)
+* R244 load-side to SPS30 branch and four gas positions
+Lw5s tap5 j5 4.9716n Rser=10.7218m
+Lw5a j5 p26 3.2976n Rser=10.6674m
+Lw5b p26 p27 0.82296n Rser=2.6622m
+Lw5c p27 u8 2.77632n Rser=8.98114m
+Lw5d j5 j17 24.57n Rser=52.9878m
+Lw5e j17 u17 3.10392n Rser=6.69393m
+Lw5f u17 p23 3.01932n Rser=9.76722m
+Lw5g j17 u24 18.7842n Rser=38.9796m
+Lw5h u24 p25 2.84148n Rser=9.19193m
+Lw5i u24 u19 19.7888n Rser=32.0075m
+Lw5j u19 p24 2.5866n Rser=8.36741m
+Lw5k u19 p22 15.6248n Rser=24.9384m
+Lw5m p22 u14 2.69604n Rser=8.72144m
+C22 p22 0 0.08u Rser=30m Lser=1n
+C23 p23 0 0.08u Rser=30m Lser=1n
+C24 p24 0 0.08u Rser=30m Lser=1n
+C25 p25 0 0.08u Rser=30m Lser=1n
+C26 p26 0 0.08u Rser=30m Lser=1n
+C27 p27 0 0.08u Rser=30m Lser=1n
+Cx8 u8 0 10n Rser=80m Lser=1.5n
+Cx14 u14 0 10n Rser=80m Lser=1.5n
+Cx17 u17 0 10n Rser=80m Lser=1.5n
+Cx19 u19 0 10n Rser=80m Lser=1.5n
+Cx24 u24 0 10n Rser=80m Lser=1.5n
+R213 tap5 cmp5 1960
+R214 cmp5 0 232
+
+Vcmd cmd 0 PULSE(0 0.185 1640u 100n 100n 200u 5m)
+Bco u14 0 I=V(cmd)*limit(V(u14)/3,0,1)
+Bpm u8 0 I=115m*limit(V(u8)/3,0,1)
+.tran 0 2050u 0 20n
+.options method=gear trtol=2 threads=1 plotwinsize=0 measdgt=12
+.save V(out) V(tap5) V(u8) V(u14) I(R244)
+.meas tran pg_start WHEN V(tap5)=4.8361 RISE=1
+.meas tran pg_low MIN V(tap5) FROM=1640u TO=1920u
+.meas tran gas_low MIN V(u14) FROM=1640u TO=1920u
+.meas tran sps_low MIN V(u8) FROM=1640u TO=1920u
+.meas tran gas_high MAX V(u14) FROM=1640u TO=2050u
+.meas tran peak MAX I(R244) FROM=900u TO=2050u
+.meas tran current AVG I(R244) FROM=1640u TO=1920u
+.meas tran peak_pre MAX V(out) FROM=180u TO=900u
+.end

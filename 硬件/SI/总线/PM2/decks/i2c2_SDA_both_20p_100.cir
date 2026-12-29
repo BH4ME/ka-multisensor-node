@@ -1,0 +1,15 @@
+i2c2_SDA_both_20p_100 PM2
+Vcc supply 0 3.3
+Rpull supply x 2700.0
+Cmain x 0 39.202305p
+Rsw2 x b2 3.7
+Csw2 b2 0 45.374043p
+Rsw3 x b3 3.7
+Csw3 b3 0 34.436597p
+Vgate gate 0 PULSE(3.3 0 100n 1n 1n 5000.0n 10500.0n)
+Sdrive x 0 gate 0 low
+.model low SW(Ron=30 Roff=1e12 Vt=1.65 Vh=.01)
+.save time v(x) v(b2) v(b3)
+.options reltol=.0001 method=trap
+.tran 2n 5900.0n 0 2n
+.end

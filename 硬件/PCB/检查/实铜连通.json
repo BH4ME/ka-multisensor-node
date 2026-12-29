@@ -1,0 +1,186 @@
+{
+  "layers": [
+    {
+      "layer": 1,
+      "name": "Top Layer",
+      "lines": 1683,
+      "length_mm": 3334.6647,
+      "non45": 5,
+      "pads": 950,
+      "vias": 974,
+      "library_vias": 4,
+      "pours": 70,
+      "islands": 102,
+      "spokes": 79,
+      "fill": 2,
+      "pour_area_sum_mm2": 14433.6324
+    },
+    {
+      "layer": 15,
+      "name": "GND",
+      "lines": 0,
+      "length_mm": 0.0,
+      "non45": 0,
+      "pads": 52,
+      "vias": 974,
+      "library_vias": 4,
+      "pours": 1,
+      "islands": 1,
+      "spokes": 83,
+      "fill": 0,
+      "pour_area_sum_mm2": 16374.5626
+    },
+    {
+      "layer": 16,
+      "name": "PWR",
+      "lines": 50,
+      "length_mm": 186.8076,
+      "non45": 0,
+      "pads": 52,
+      "vias": 974,
+      "library_vias": 4,
+      "pours": 18,
+      "islands": 21,
+      "spokes": 0,
+      "fill": 0,
+      "pour_area_sum_mm2": 6638.1057
+    },
+    {
+      "layer": 17,
+      "name": "SIG_GND",
+      "lines": 134,
+      "length_mm": 949.4744,
+      "non45": 0,
+      "pads": 52,
+      "vias": 974,
+      "library_vias": 4,
+      "pours": 1,
+      "islands": 2,
+      "spokes": 83,
+      "fill": 0,
+      "pour_area_sum_mm2": 15991.6241
+    },
+    {
+      "layer": 18,
+      "name": "GND2",
+      "lines": 0,
+      "length_mm": 0.0,
+      "non45": 0,
+      "pads": 52,
+      "vias": 974,
+      "library_vias": 4,
+      "pours": 1,
+      "islands": 1,
+      "spokes": 83,
+      "fill": 0,
+      "pour_area_sum_mm2": 16467.7349
+    },
+    {
+      "layer": 2,
+      "name": "Bottom Layer",
+      "lines": 431,
+      "length_mm": 1987.4404,
+      "non45": 0,
+      "pads": 52,
+      "vias": 974,
+      "library_vias": 4,
+      "pours": 7,
+      "islands": 8,
+      "spokes": 82,
+      "fill": 0,
+      "pour_area_sum_mm2": 15294.6433
+    }
+  ],
+  "stack_mil": [
+    [
+      1000,
+      1,
+      1.377953
+    ],
+    [
+      1001,
+      361,
+      3.913386
+    ],
+    [
+      1002,
+      15,
+      0.598425
+    ],
+    [
+      1003,
+      362,
+      21.653543
+    ],
+    [
+      1004,
+      16,
+      0.598425
+    ],
+    [
+      1005,
+      363,
+      4.283465
+    ],
+    [
+      1006,
+      17,
+      0.598425
+    ],
+    [
+      1007,
+      364,
+      21.653543
+    ],
+    [
+      1008,
+      18,
+      0.598425
+    ],
+    [
+      1009,
+      365,
+      3.913386
+    ],
+    [
+      9000,
+      2,
+      1.377953
+    ]
+  ],
+  "physical_stack_matches": true,
+  "board_dimensions_mm": [
+    110.0,
+    160.0
+  ],
+  "invalid_layers": [],
+  "latent_pours": 0,
+  "missing_poured": [],
+  "empty_pours": [],
+  "library_vias": [
+    [
+      "U21:e60",
+      "EFUSE_RTN"
+    ],
+    [
+      "U21:e61",
+      "EFUSE_RTN"
+    ],
+    [
+      "U21:e62",
+      "EFUSE_RTN"
+    ],
+    [
+      "U21:e63",
+      "EFUSE_RTN"
+    ]
+  ],
+  "opens": [],
+  "isolated": [],
+  "short_pairs": [],
+  "naked_ends": [],
+  "acute_joints": [],
+  "via_on_pad": [],
+  "under_3p97mil_no_pour": [],
+  "offboard": []
+}

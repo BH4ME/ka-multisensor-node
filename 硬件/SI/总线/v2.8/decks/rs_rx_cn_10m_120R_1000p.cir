@@ -1,0 +1,16 @@
+rs_rx_cn_10m_120R_1000p v2.8
+Vdrv src 0 PULSE(-3.3 3.3 20n 3.75n 3.75n 104166.66666666667n 208333.33333333334n)
+Rdrv src far 40
+R19 cn 0 120.0
+Ctvs chip 0 500.9101385p
+Rseries chip cn 20.0
+Ccn cn 0 0.8488370000000001p
+Rloss1 cn start 0.8999999999999999
+Tline start 0 end 0 z0=120 td=50n
+Rloss2 end far 0.8999999999999999
+Rremote far 0 120
+Cremote far 0 15p
+.save time v(chip)
+.options reltol=.0001 method=trap
+.tran 0.65n 10900n 0 0.65n
+.end

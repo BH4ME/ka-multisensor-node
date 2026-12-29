@@ -1,0 +1,56 @@
+{
+  "version": "v2.8",
+  "board": "PCB_v2.8",
+  "schematic": "Schematic_v2.8",
+  "source_comparison": [
+    {
+      "file": "KA_v2.8.epro2",
+      "sha256": "de79859cdeebf274ff04b29ce6d3137dcaf73c2146130110840e21d5bd4744df",
+      "source_sha256": "f98d31ef43c69856416c2e3c4f4d5187afd282379066ca89e0700bb183600199",
+      "records": 32721,
+      "changed": {
+        "META": 3,
+        "TEXT": 12,
+        "STRING": 1
+      }
+    },
+    {
+      "file": "原理图/KA_v2.8.epro2",
+      "sha256": "c909e93581db7e9339de7798eaea4d455cf908ff10b293a5984892a6c1840444",
+      "source_sha256": "e33330069379da7f22374d1cdf6a877f8012f54a431500b810ad41d495600136",
+      "records": 25393,
+      "changed": {
+        "META": 2,
+        "TEXT": 12
+      }
+    }
+  ],
+  "components": 296,
+  "logical_pins": 947,
+  "nets": 178,
+  "pcb_netlist_equal_except_for_project_id": true,
+  "schematic_netlist_equal_except_for_project_id": true,
+  "gerber_sha256": "86d0fd78ce60b9caeb9c48664e6bd282261dcecbce79128b431c8949f1cef6c3",
+  "gerber_comparison": {
+    "total_files": 21,
+    "changed": [
+      "Gerber_BottomSilkscreenLayer.GBO"
+    ]
+  },
+  "drc": {
+    "pcb": 0,
+    "ratlines": 0,
+    "schematic_warning_groups": 1
+  },
+  "public_copy": {
+    "retained": "Schematic and PCB electrical geometry. The preceding change counts refer to the board-label update only.",
+    "removed": "Editor account metadata and account-specific references in the source and 3D Model fields.",
+    "model_links_cleared": [
+      "U14",
+      "U17",
+      "U19",
+      "U24"
+    ],
+    "sha256_scope": "Published files"
+  }
+}

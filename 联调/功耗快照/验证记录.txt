@@ -1,0 +1,56 @@
+﻿2026-12-14  |  KA_v2.8  |  USB CDC 功耗快照  |  模拟数据  |  未连接实物
+
+输入来自 make_demo.c 构造的两个读数。使用固件 power_manager_snapshot、
+node_frame_encode 和 node_frame_decode 生成并反解明文帧。连续生成两次的文件一致。
+demo_frame.hex 和 demo_payload.hex 均为十六进制文本，不能作为烧录文件。
+decode.py 读取一条明文应答或独立载荷。独立载荷没有 CRC，不能验证传输完整性。
+
+Python 3.11.4  标准库
+python -B -X utf8 decode.py demo_frame.hex
+python -B -X utf8 decode.py demo_payload.hex
+python -B -X utf8 -m unittest -v test_decode.py
+
+如需重新生成两个示例文件，在本目录使用 PowerShell，先把 UCRT64 GCC 加入 PATH。
+以下命令会覆盖两个 demo_*.hex 文件。工作目录中已有的实测记录请另取文件名。
+
+$work = Join-Path $env:TEMP ('ka-demo-' + [guid]::NewGuid().ToString('N'))
+powershell.exe -NoProfile -File ..\..\固件\build.ps1 -Target pc -BuildDir $work
+gcc.exe -std=c11 -Wall -Wextra -I../../固件/include make_demo.c "$work/pc/libsensor_node_core.a" -o "$work/make_demo.exe"
+& "$work/make_demo.exe"
+
+GCC 16.1.0  生成结果
+SIMULATED / C round trip OK / payload=72 frame=94
+
+SHA-256  十六进制文本
+BB77754B6C6DE320C6ADCC24D793D881A5B00083356F48B8FC36D88C34A9EE28  demo_frame.hex
+00817B01E41463063D2CD91EB145588C5D34132BE9BCB9984DCD19B3FC11E1B4  demo_payload.hex
+
+demo_frame.hex
+模拟数据
+设备 0x1122334455667788  序号 42  CRC 0xC312 通过
+U61  已识别 1  已停机 1  最近错误码 0  累计错误 0
+已有读数 0x03  累计欠压 0x02  最近拒绝 0x02
+CH1 TP6  12345 ms  5120 mV  -40 µV  -400 µA  -2048 µW
+CH2 TP5  23456 ms  4792 mV  4000 µV  200000 µA  958400 µW  曾欠压  最近拒绝
+CH3 TP10  未测
+
+demo_payload.hex
+模拟数据
+独立载荷，未附帧头与 CRC
+U61  已识别 1  已停机 1  最近错误码 0  累计错误 0
+已有读数 0x03  累计欠压 0x02  最近拒绝 0x02
+CH1 TP6  12345 ms  5120 mV  -40 µV  -400 µA  -2048 µW
+CH2 TP5  23456 ms  4792 mV  4000 µV  200000 µA  958400 µW  曾欠压  最近拒绝
+CH3 TP10  未测
+
+test_bad_crc (test_decode.SnapshotTests.test_bad_crc) ... ok
+test_bad_format (test_decode.SnapshotTests.test_bad_format) ... ok
+test_bad_header_or_length (test_decode.SnapshotTests.test_bad_header_or_length) ... ok
+test_firmware_output (test_decode.SnapshotTests.test_firmware_output) ... ok
+test_low_and_rejected (test_decode.SnapshotTests.test_low_and_rejected) ... ok
+test_signed_and_missing (test_decode.SnapshotTests.test_signed_and_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

@@ -1,0 +1,15 @@
+﻿Release v2.8 board KA_v2.8 status 2.8.0
+Firmware defaults = Python defaults, 188 bytes
+1 HELLO 0
+2 GET_CONFIG 0
+3 CONFIG 188
+4 STATUS 70
+5 TELEMETRY 132
+6 SET_TIME 12
+7 COMMAND 27
+8 ACK 8
+9 NACK 8
+10 LOG_READ_REQUEST 8
+11 LOG_PAGE 23
+22 framing checks passed.
+JSON 0x7000 []

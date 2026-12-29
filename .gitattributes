@@ -1,0 +1,10 @@
+# Keep versioned files byte-identical to the published checksums on every OS.
+* -text
+*.epro2 binary
+*.pdf binary
+*.bin binary
+*.elf binary
+*.png binary
+*.whl binary
+*.zip binary
+*.gz binary

@@ -1,0 +1,165 @@
+LTspice 26.2.1 for Windows
+Circuit: .\PM3_stress_overlap.cir
+Start Time: Sun Dec 13 20:50:03 2026
+Options:plotwinsize=0 threads=1 measdgt=12 reltol=.0002
+solver = Normal
+Maximum thread count: 1
+tnom = 27
+temp = 27
+method = trap
+reltol = 0.0002
+C35: Increased Cpar to 2.5e-12
+C53: Increased Cpar to 2.5e-12
+C54: Increased Cpar to 2.5e-12
+C55: Increased Cpar to 2.5e-12
+C56: Increased Cpar to 2.5e-12
+C57: Increased Cpar to 8e-14
+C65: Increased Cpar to 2.5e-12
+C118: Increased Cpar to 2.5e-12
+C119: Increased Cpar to 2.5e-12
+C52: Increased Cpar to 2.5e-12
+C127: Increased Cpar to 2.5e-12
+C128: Increased Cpar to 2.5e-12
+C49: Increased Cpar to 2.5e-12
+C136: Increased Cpar to 2.5e-12
+C137: Increased Cpar to 2.5e-12
+C121: Increased Cpar to 5.5e-12
+C122: Increased Cpar to 5.5e-12
+C123: Increased Cpar to 5.5e-12
+C124: Increased Cpar to 5.5e-12
+C88: Increased Cpar to 1.88e-12
+C92: Increased Cpar to 1.88e-12
+C87: Increased Cpar to 4e-12
+C13: Increased Cpar to 8e-14
+C28: Increased Cpar to 8e-14
+C29: Increased Cpar to 8e-14
+C30: Increased Cpar to 8e-14
+C32: Increased Cpar to 8e-14
+C33: Increased Cpar to 4e-13
+C85: Increased Cpar to 8e-14
+C156: Increased Cpar to 4e-12
+C4: Increased Cpar to 8e-14
+C5: Increased Cpar to 8e-14
+C6: Increased Cpar to 8e-14
+C7: Increased Cpar to 8e-14
+C36: Increased Cpar to 4e-13
+C62: Increased Cpar to 1.88e-12
+C67: Increased Cpar to 8e-14
+C68: Increased Cpar to 8e-14
+C69: Increased Cpar to 8e-14
+C70: Increased Cpar to 8e-14
+C71: Increased Cpar to 8e-14
+C72: Increased Cpar to 8e-14
+C16: Increased Cpar to 8e-14
+C145: Increased Cpar to 8e-14
+C146: Increased Cpar to 8e-14
+C147: Increased Cpar to 8e-14
+C149: Increased Cpar to 8e-14
+C154: Increased Cpar to 8e-14
+C139: Increased Cpar to 5.5e-12
+C140: Increased Cpar to 5.5e-12
+C141: Increased Cpar to 5.5e-12
+C142: Increased Cpar to 5.5e-12
+C22: Increased Cpar to 1.88e-12
+C23: Increased Cpar to 1.88e-12
+C24: Increased Cpar to 1.88e-12
+C25: Increased Cpar to 1.88e-12
+C26: Increased Cpar to 8e-14
+C27: Increased Cpar to 1.88e-12
+Cx8: Increased Cpar to 1e-14
+Cx14: Increased Cpar to 1e-14
+Cx17: Increased Cpar to 1e-14
+Cx19: Increased Cpar to 1e-14
+Cx24: Increased Cpar to 1e-14
+C130: Increased Cpar to 5.5e-12
+C131: Increased Cpar to 5.5e-12
+C132: Increased Cpar to 5.5e-12
+C133: Increased Cpar to 5.5e-12
+C73: Increased Cpar to 8e-14
+C74: Increased Cpar to 8e-14
+C90: Increased Cpar to 1.88e-12
+C89: Increased Cpar to 4e-12
+C12: Increased Cpar to 8e-14
+C15: Increased Cpar to 8e-14
+C157: Increased Cpar to 8.8e-13
+C91: Increased Cpar to 4e-12
+C31: Increased Cpar to 8e-14
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+.\PM3_stress_overlap.cir
+
+sys_pre: V(sys)=5.5642580986 at 1.9e-05
+sys_min: MIN(V(sys))=5.47817087173 FROM 2e-05 TO 0.00014
+sys_plateau: AVG(V(sys))=5.48265644875 FROM 8.5e-05 TO 9.5e-05
+sys_max: MAX(V(sys))=5.56849431992 FROM 2e-05 TO 0.00014
+vin53_pre: V(vin53)=5.56264925003 at 1.9e-05
+vin53_min: MIN(V(vin53))=5.4737906456 FROM 2e-05 TO 0.00014
+vin53_plateau: AVG(V(vin53))=5.47851959706 FROM 8.5e-05 TO 9.5e-05
+vin53_max: MAX(V(vin53))=5.567070961 FROM 2e-05 TO 0.00014
+aon_pre: V(aon)=4.97074699402 at 1.9e-05
+aon_min: MIN(V(aon))=4.93229007721 FROM 2e-05 TO 0.00014
+aon_plateau: AVG(V(aon))=4.94609195805 FROM 8.5e-05 TO 9.5e-05
+aon_max: MAX(V(aon))=4.98438167572 FROM 2e-05 TO 0.00014
+lora_pre: V(lora)=3.18981790543 at 1.9e-05
+lora_min: MIN(V(lora))=3.15744709969 FROM 2e-05 TO 0.00014
+lora_plateau: AVG(V(lora))=3.16577938643 FROM 8.5e-05 TO 9.5e-05
+lora_max: MAX(V(lora))=3.1988389492 FROM 2e-05 TO 0.00014
+mcu_pre: V(mcu)=3.18950915337 at 1.9e-05
+mcu_min: MIN(V(mcu))=3.15049004555 FROM 2e-05 TO 0.00014
+mcu_plateau: AVG(V(mcu))=3.16444529657 FROM 8.5e-05 TO 9.5e-05
+mcu_max: MAX(V(mcu))=3.20346927643 FROM 2e-05 TO 0.00014
+tap5_pre: V(tap5)=4.94289159775 at 1.9e-05
+tap5_min: MIN(V(tap5))=4.88400316238 FROM 2e-05 TO 0.00014
+tap5_plateau: AVG(V(tap5))=4.894920994 FROM 8.5e-05 TO 9.5e-05
+tap5_max: MAX(V(tap5))=4.95380973816 FROM 2e-05 TO 0.00014
+u8_pre: V(u8)=4.93909311295 at 1.9e-05
+u8_min: MIN(V(u8))=4.87821722031 FROM 2e-05 TO 0.00014
+u8_plateau: AVG(V(u8))=4.8891419899 FROM 8.5e-05 TO 9.5e-05
+u8_max: MAX(V(u8))=4.95001459122 FROM 2e-05 TO 0.00014
+u14_pre: V(u14)=4.94165897369 at 1.9e-05
+u14_min: MIN(V(u14))=4.83781385422 FROM 2e-05 TO 0.00014
+u14_plateau: AVG(V(u14))=4.84884834252 FROM 8.5e-05 TO 9.5e-05
+u14_max: MAX(V(u14))=4.95266437531 FROM 2e-05 TO 0.00014
+u17_pre: V(u17)=4.94165897369 at 1.9e-05
+u17_min: MIN(V(u17))=4.87096452713 FROM 2e-05 TO 0.00014
+u17_plateau: AVG(V(u17))=4.88191513024 FROM 8.5e-05 TO 9.5e-05
+u17_max: MAX(V(u17))=4.95259618759 FROM 2e-05 TO 0.00014
+u19_pre: V(u19)=4.94165897369 at 1.9e-05
+u19_min: MIN(V(u19))=4.85006666183 FROM 2e-05 TO 0.00014
+u19_plateau: AVG(V(u19))=4.86108224678 FROM 8.5e-05 TO 9.5e-05
+u19_max: MAX(V(u19))=4.95264816284 FROM 2e-05 TO 0.00014
+u24_pre: V(u24)=4.94165897369 at 1.9e-05
+u24_min: MIN(V(u24))=4.8637213707 FROM 2e-05 TO 0.00014
+u24_plateau: AVG(V(u24))=4.87470942288 FROM 8.5e-05 TO 9.5e-05
+u24_max: MAX(V(u24))=4.95262765884 FROM 2e-05 TO 0.00014
+tap6_pre: V(tap6)=5.12653875351 at 1.9e-05
+tap6_min: MIN(V(tap6))=5.10504627228 FROM 2e-05 TO 0.00014
+tap6_plateau: AVG(V(tap6))=5.11167075348 FROM 8.5e-05 TO 9.5e-05
+tap6_max: MAX(V(tap6))=5.13299322128 FROM 2e-05 TO 0.00014
+cn1_pre: V(cn1)=5.12506437302 at 1.9e-05
+cn1_min: MIN(V(cn1))=5.10353660583 FROM 2e-05 TO 0.00014
+cn1_plateau: AVG(V(cn1))=5.11019584122 FROM 8.5e-05 TO 9.5e-05
+cn1_max: MAX(V(cn1))=5.1315536499 FROM 2e-05 TO 0.00014
+tp9_pre: V(tp9)=3.19124722481 at 1.9e-05
+tp9_min: MIN(V(tp9))=3.17612051964 FROM 2e-05 TO 0.00014
+tp9_plateau: AVG(V(tp9))=3.18330619192 FROM 8.5e-05 TO 9.5e-05
+tp9_max: MAX(V(tp9))=3.19843244553 FROM 2e-05 TO 0.00014
+u6_pre: V(u6)=3.19091272354 at 1.9e-05
+u6_min: MIN(V(u6))=3.16617178917 FROM 2e-05 TO 0.00014
+u6_plateau: AVG(V(u6))=3.17369912958 FROM 8.5e-05 TO 9.5e-05
+u6_max: MAX(V(u6))=3.19844222069 FROM 2e-05 TO 0.00014
+u9_pre: V(u9)=3.19092917442 at 1.9e-05
+u9_min: MIN(V(u9))=3.16691374779 FROM 2e-05 TO 0.00014
+u9_plateau: AVG(V(u9))=3.17439897719 FROM 8.5e-05 TO 9.5e-05
+u9_max: MAX(V(u9))=3.19841575623 FROM 2e-05 TO 0.00014
+tap10_pre: V(tap10)=3.29131579399 at 1.9e-05
+tap10_min: MIN(V(tap10))=3.28843069077 FROM 2e-05 TO 0.00014
+tap10_plateau: AVG(V(tap10))=3.28892500763 FROM 8.5e-05 TO 9.5e-05
+tap10_max: MAX(V(tap10))=3.29699587822 FROM 2e-05 TO 0.00014
+u28_pre: V(u28)=3.29129767418 at 1.9e-05
+u28_min: MIN(V(u28))=3.28591704369 FROM 2e-05 TO 0.00014
+u28_plateau: AVG(V(u28))=3.2884289259 FROM 8.5e-05 TO 9.5e-05
+u28_max: MAX(V(u28))=3.29377698898 FROM 2e-05 TO 0.00014
+
+Total elapsed time: 2.123 seconds.

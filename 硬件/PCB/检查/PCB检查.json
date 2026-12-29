@@ -1,0 +1,309 @@
+{
+  "board": "PCB_v2.8",
+  "sha256": "de79859cdeebf274ff04b29ce6d3137dcaf73c2146130110840e21d5bd4744df",
+  "source_netlist": "e48ddd01d474b4e5edf3b9ae3c13a479fa5e7d510cfaa8e4d7f114c28d5f9a7a",
+  "reference_sha256": "021adaa6e1115f0a9dd0b36b61627fd3a2661f51d2680aee3f2cee8d7ae69d66",
+  "schematic_sha256": "125fce8b1585d696f6a2c544c06105fc5f14ad174c1457bbc879e0b15c5588a2",
+  "design_sha256": "c909e93581db7e9339de7798eaea4d455cf908ff10b293a5984892a6c1840444",
+  "gerber_sha256": "86d0fd78ce60b9caeb9c48664e6bd282261dcecbce79128b431c8949f1cef6c3",
+  "components": 296,
+  "side_counts": {
+    "1": 296
+  },
+  "added": [
+    "C150",
+    "C151",
+    "C152",
+    "C153",
+    "C154",
+    "C156",
+    "C157",
+    "CN3",
+    "Q3",
+    "Q4",
+    "R228",
+    "R229",
+    "R230",
+    "R231",
+    "R232",
+    "R233",
+    "R234",
+    "R235",
+    "R236",
+    "R237",
+    "R238",
+    "R239",
+    "R240",
+    "R241",
+    "R242",
+    "R243",
+    "R244",
+    "R245",
+    "R246",
+    "R247",
+    "R248",
+    "R249",
+    "U59",
+    "U60",
+    "U61"
+  ],
+  "removed": [
+    "C14",
+    "U13"
+  ],
+  "moves": [
+    "C16",
+    "C85",
+    "R19",
+    "R24",
+    "R205",
+    "R227",
+    "TP5",
+    "U12"
+  ],
+  "positions": {
+    "same": 253,
+    "removed": 2,
+    "moved": 8,
+    "added": 35
+  },
+  "native_pad_check": {
+    "checked": true,
+    "physical_pads": 950,
+    "unique_pins": 947,
+    "repeated_numbers": {
+      "U7.3": 4
+    },
+    "exported_missing_on_board": [],
+    "discrepancies": [],
+    "export_match": true
+  },
+  "pad_discrepancies": [],
+  "schematic_counts": {
+    "pcb_parts": 296,
+    "sch_parts": 296,
+    "pcb_pins": 947,
+    "sch_pins": 947,
+    "pcb_nets": 178,
+    "sch_nets": 178,
+    "property_updates": 0,
+    "footprints": 12,
+    "pin_actions": {
+      "keep": 947
+    },
+    "net_actions": {
+      "keep": 178
+    }
+  },
+  "schematic_pad_nets": true,
+  "schematic_part_fields": 0,
+  "schematic_fp_delta": [
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP6",
+    "TP7",
+    "TP8",
+    "TP9",
+    "TP10",
+    "TP11",
+    "TP12",
+    "TP13"
+  ],
+  "unchanged_testpoints": [
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP6",
+    "TP7",
+    "TP8",
+    "TP9",
+    "TP10",
+    "TP11",
+    "TP12",
+    "TP13"
+  ],
+  "NC_count": 63,
+  "label_layer_errors": [],
+  "assembly_by_kind": {
+    "silk/silk": 8
+  },
+  "body_sources": {
+    "shape_layer": 263,
+    "legacy_body": 4,
+    "pad_only": 14,
+    "outer_circle": 10,
+    "silk_body_estimate": 5
+  },
+  "critical_body_hits": [],
+  "new_assembly_conflicts": [],
+  "outside_board": [
+    {
+      "side": 1,
+      "ref": "U7",
+      "kind": "body"
+    }
+  ],
+  "gerber_match": {
+    "1": {
+      "stroke_count": 11562,
+      "labels_mapped": 301,
+      "expected": 301,
+      "unmatched_strokes": 7
+    },
+    "2": {
+      "stroke_count": 173,
+      "labels_mapped": 1,
+      "expected": 1,
+      "unmatched_strokes": 8
+    }
+  },
+  "paste_only": [],
+  "key_failures": [],
+  "key_refs": 49,
+  "native_vs_exported_parts": [],
+  "native_drc": {
+    "sha256": "43ccf455fdedfb884fe671ea2f4693d51f4934a9d554aae7c5ddfeb09ec22819",
+    "count": 0
+  },
+  "native_ratlines": {
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "count": 0
+  },
+  "native_diff": {
+    "sha256": "6985224cb6f29785e37b4b51c0e8fbc6c7ff7ae82f0a3a5d9e7b9464f0b9f767",
+    "count": 178
+  },
+  "HSNT_rule_nets": [
+    "$9N10",
+    "$9N16",
+    "$9N18",
+    "B_CO",
+    "B_DO",
+    "B_SENSE",
+    "B_VDD",
+    "CELL_B_N"
+  ],
+  "HSNT_rule_match": true,
+  "SMD_pairs_under_5p9843mil": [
+    {
+      "a": "U59.1",
+      "b": "U59.2",
+      "net_a": "$9N18",
+      "net_b": "$9N16",
+      "gap_mm": 0.15
+    },
+    {
+      "a": "U59.8",
+      "b": "U59.7",
+      "net_a": "B_VDD",
+      "net_b": "$9N10",
+      "gap_mm": 0.15
+    },
+    {
+      "a": "U59.2",
+      "b": "U59.3",
+      "net_a": "$9N16",
+      "net_b": "B_CO",
+      "gap_mm": 0.15
+    },
+    {
+      "a": "U59.7",
+      "b": "U59.6",
+      "net_a": "$9N10",
+      "net_b": "CELL_B_N",
+      "gap_mm": 0.15
+    },
+    {
+      "a": "U59.3",
+      "b": "U59.4",
+      "net_a": "B_CO",
+      "net_b": "B_DO",
+      "gap_mm": 0.15
+    },
+    {
+      "a": "U59.6",
+      "b": "U59.5",
+      "net_a": "CELL_B_N",
+      "net_b": "B_SENSE",
+      "gap_mm": 0.15
+    }
+  ],
+  "layer_ids": [
+    1,
+    15,
+    16,
+    17,
+    18,
+    2
+  ],
+  "stack_matches": true,
+  "same_stack": true,
+  "dimensions_mm": [
+    110.0,
+    160.0
+  ],
+  "trace_count": 2298,
+  "trace_length_mm": 6458.3871,
+  "board_vias": 974,
+  "embedded_vias": 4,
+  "live_pours": 98,
+  "copper_risks": {
+    "opens": 0,
+    "isolated": 0,
+    "short_pairs": 0,
+    "naked_ends": 0,
+    "acute_joints": 0,
+    "via_on_pad": 0,
+    "under_3p97mil_no_pour": 0,
+    "offboard": 0,
+    "missing_poured": 0,
+    "empty_pours": 0,
+    "invalid_layers": 0
+  },
+  "NC_touched": [],
+  "R232_tests": [
+    {
+      "cut": "R232.2",
+      "source": "U59.5",
+      "net": "B_SENSE",
+      "local_pads": [
+        "U59.5"
+      ],
+      "vias": [],
+      "layers": [
+        1
+      ],
+      "contact_mil": 6.0,
+      "missing_local": [],
+      "external": [],
+      "separate": true
+    },
+    {
+      "cut": "R232.1",
+      "source": "U59.6",
+      "net": "CELL_B_N",
+      "local_pads": [
+        "C150.1",
+        "C151.1",
+        "C152.1",
+        "C153.1",
+        "R239.2",
+        "U59.6",
+        "U60.2"
+      ],
+      "vias": [],
+      "layers": [
+        1
+      ],
+      "contact_mil": 6.0,
+      "missing_local": [],
+      "external": [],
+      "separate": true
+    }
+  ],
+  "key_nets": 43,
+  "key_net_fails": []
+}

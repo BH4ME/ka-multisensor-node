@@ -1,0 +1,21 @@
+LTspice 26.2.1 for Windows
+Circuit: .\PM3_high_56.cir
+Start Time: Sun Dec 13 20:46:20 2026
+Options:method=gear threads=1 plotwinsize=0 measdgt=12
+solver = Normal
+Maximum thread count: 1
+tnom = 27
+temp = 27
+method = Gear
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+.\PM3_high_56.cir
+
+start5: V(tap)=4.90057039261 at 0.005
+settled: MIN(V(tap))=4.90057039261 FROM 0.095 TO 0.1
+peak: MAX(I(Rseries))=1 FROM 0.001 TO 0.02
+pgdown: V(tp5)=4.43652877 AT 0.0815988754733
+left: V(tp5)=3.7834014 at 0.151
+
+Total elapsed time: 0.102 seconds.

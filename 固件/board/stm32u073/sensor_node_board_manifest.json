@@ -1,0 +1,237 @@
+{
+  "mcu": "STM32U073CBT6",
+  "flash": {
+    "origin": "0x08000000",
+    "capacity_bytes": 131072,
+    "application_bytes": 114688,
+    "log_base": "0x0801C000",
+    "log_bytes": 16384
+  },
+  "peripherals": {
+    "USART1": {
+      "role": "debug",
+      "pins": {
+        "tx": "PA9"
+      }
+    },
+    "USB": {
+      "role": "device",
+      "pins": {
+        "dm": {
+          "pin": "PA11 [PA9]",
+          "signal": "USB_DM",
+          "net": "USB_1_N",
+          "package_pin": 32
+        },
+        "dp": {
+          "pin": "PA12 [PA10]",
+          "signal": "USB_DP",
+          "net": "USB_1_P",
+          "package_pin": 33
+        }
+      },
+      "firmware_requirements": [
+        "enable VDDUSB",
+        "select HSI48 as the 48 MHz USB clock",
+        "enable USB_DRD_FS_IRQn",
+        "run a DFU-capable boot path or USB CDC ACM device firmware"
+      ]
+    },
+    "USART2": {
+      "role": "lorawan",
+      "pins": {
+        "tx": "PA2",
+        "rx": "PA3"
+      }
+    },
+    "USART3": {
+      "role": "ws302_rs485",
+      "pins": {
+        "tx": "PB8",
+        "rx": "PB9",
+        "de_re": "PB1"
+      }
+    },
+    "UART4": {
+      "role": "huashenke_u15",
+      "pins": {
+        "tx": "PA0",
+        "rx": "PA1"
+      }
+    },
+    "I2C1": {
+      "role": "always_on",
+      "pins": {
+        "scl": "PB6",
+        "sda": "PB7"
+      }
+    },
+    "I2C2": {
+      "role": "switched_sensor",
+      "pins": {
+        "scl": "PB10",
+        "sda": "PB11"
+      }
+    },
+    "SPI1": {
+      "role": "mx25r6435f",
+      "pins": {
+        "sck": "PA5",
+        "miso": "PA6",
+        "mosi": "PA7",
+        "cs": "PA4"
+      }
+    }
+  },
+  "signals": {
+    "SPST_4_INH": {
+      "pin": "PB15",
+      "direction": "output",
+      "active_high": true,
+      "safe_level": true
+    },
+    "SPST_A": {
+      "pin": "PA15",
+      "direction": "output",
+      "active_high": true,
+      "safe_level": false
+    },
+    "SPST_B": {
+      "pin": "PA8",
+      "direction": "output",
+      "active_high": true,
+      "safe_level": false
+    },
+    "USART3_RTS_DE": {
+      "pin": "PB1",
+      "direction": "output",
+      "active_high": true,
+      "safe_level": false
+    },
+    "TP6_PWR_GOOD": {
+      "pin": "PB2",
+      "direction": "input",
+      "active_high": true,
+      "safe_level": false
+    },
+    "TP5_PWR_GOOD": {
+      "pin": "PB3",
+      "direction": "input",
+      "active_high": true,
+      "safe_level": false
+    },
+    "TP10_PWR_GOOD": {
+      "pin": "PC13",
+      "direction": "input",
+      "active_high": true,
+      "safe_level": false
+    },
+    "CHG_ENABLE": {
+      "pin": "PA10",
+      "direction": "output",
+      "active_high": true,
+      "safe_level": false
+    },
+    "PMIC_INT": {
+      "pin": "PB4",
+      "direction": "input",
+      "active_high": true,
+      "safe_level": false
+    },
+    "BMP585_INT": {
+      "pin": "PB5",
+      "direction": "input",
+      "active_high": true,
+      "safe_level": false
+    },
+    "USB_VBUS_OK_N": {
+      "pin": "PB0",
+      "direction": "input",
+      "active_high": false,
+      "safe_level": true
+    },
+    "5V_SENSOR_1_EN": {
+      "pin": "PB14",
+      "direction": "output",
+      "active_high": true,
+      "safe_level": false,
+      "cube_label": "SENSOR_1_EN",
+      "drives": [
+        "U47.3",
+        "U41.5"
+      ]
+    },
+    "5V_SENSOR_2_EN": {
+      "pin": "PB12",
+      "direction": "output",
+      "active_high": true,
+      "safe_level": false,
+      "cube_label": "SENSOR_2_EN",
+      "drives": [
+        "U53.3"
+      ]
+    },
+    "I2C2_SENSOR_2_BUS_EN": {
+      "pin": "PF0",
+      "direction": "output",
+      "active_high": true,
+      "safe_level": false
+    },
+    "3.3V_SENSOR_3_EN": {
+      "pin": "PB13",
+      "direction": "output",
+      "active_high": true,
+      "safe_level": false,
+      "cube_label": "SENSOR_3_EN",
+      "drives": [
+        "U42.5"
+      ]
+    },
+    "I2C2_SENSOR_3_BUS_EN": {
+      "pin": "PF1",
+      "direction": "output",
+      "active_high": true,
+      "safe_level": false
+    }
+  },
+  "power_domains": {
+    "SENSOR_1": {
+      "rail": "5V_SENSOR_1",
+      "control": "5V_SENSOR_1_EN",
+      "power_good": "TP6_PWR_GOOD",
+      "loads": [
+        "WS302",
+        "THVD1450"
+      ],
+      "rs485_switch": "TP9_OK",
+      "switch_device": "U9",
+      "power_good_inputs": [
+        "TP6_OK",
+        "TP9_OK"
+      ],
+      "transceiver_rail": "3.3V_SENSOR_1"
+    },
+    "SENSOR_2": {
+      "rail": "5V_SENSOR_2",
+      "control": "5V_SENSOR_2_EN",
+      "power_good": "TP5_PWR_GOOD",
+      "loads": [
+        "SPS30",
+        "Huashenke CO/NO2/SO2/EXTRA"
+      ],
+      "i2c_switch": "I2C2_SENSOR_2_BUS_EN",
+      "switch_device": "U12"
+    },
+    "SENSOR_3": {
+      "rail": "3.3V_SENSOR_3",
+      "control": "3.3V_SENSOR_3_EN",
+      "power_good": "TP10_PWR_GOOD",
+      "loads": [
+        "SDP33"
+      ],
+      "i2c_switch": "I2C2_SENSOR_3_BUS_EN",
+      "switch_device": "U12"
+    }
+  },
+  "board": "KA_v2.8"
+}

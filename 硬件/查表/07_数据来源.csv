@@ -1,0 +1,16 @@
+﻿v2.8 原始文件名或沿用的软件文件名,读表规则与核对范围,原始输入 SHA-256
+KA_v2.8.epro2,图页序号及标题取 SCH_PAGE 的 zIndex 和 title。顶视坐标相对板框外接矩形左上，X 向右、Y 向下；用于定位，不作制板数据,de79859cdeebf274ff04b29ce6d3137dcaf73c2146130110840e21d5bd4744df
+原理图网表.json,原理图 296 个位号、947 个逻辑管脚。名称以符号为准，电压方向及用途另据电路和代码标注,125fce8b1585d696f6a2c544c06105fc5f14ad174c1457bbc879e0b15c5588a2
+PCB网表.json,按位号和脚号与原理图逐项核对。178 个非空网络，未分配不等于接地,e48ddd01d474b4e5edf3b9ae3c13a479fa5e7d510cfaa8e4d7f114c28d5f9a7a
+焊盘逐项对照.csv,950 个实体焊盘。U7.3 对应四个焊盘。原生单位 mil，乘 0.0254 转为毫米,d5482d54433fda45d28b408cee4304874242b7ffe288ac3c8fc67dbd25e12531
+plot.json,板框原点和尺寸。X = (原生 X + 2498.5512) × 0.0254，Y = (8456.7008 − 原生 Y) × 0.0254，输出 mm,552bf23ab6e9689f3ca5fcbd109df914ca0d32bae16270ec75260893a4997532
+电池选配.csv,主板默认跳线均不装。A、B 两组互斥。R206 不装，禁充。B 仅限台架,a03fcad1c1f43ab6b9f0661aff6f5d1631c7c1adb980fac41d578f218e92d974
+元件与网络变更.csv,相对 PM2 的网表变化。物料表未填写选配项表示此处没有额外说明，不能据此下单,16916b611c77342ba3e4f4b5e3e3aca10bd7faa30cdb8d03aacedd984ef7d4a7
+原理图DRC.json,12 个位号存在物料属性警告，需核对料号和封装,e7abdbba9a4cdcf0fc3d2b20496e37b7ae3367d9ef128a786621eda3361b48b7
+sensor_node_board_manifest.json,固件板名为 KA_v2.8。信号以物理脚名匹配 v2.8，SPI 串阻前后的网络名不同,013cc02c6062c6fd9b74a9f9a60dc509018956584315893a1cb36d529ca1759c
+stm32u073_schematic_contract.h,固件逻辑信号名按 U26 封装脚号核验，PB1 共用 DE 和 /RE,97257ed42b3be866632a316d2d08866a9f223ee2935f43136f65e8b9dc2871d5
+stm32u073_board_bindings.c,GPIO 物理电平与逻辑含义。PF0、PF1 和 PA10 均采用反相绑定,89ef7d275a739e26a8ab1ba039fba26b1b8f34673c11758a290067433ee19d12
+stm32u073_peripherals.c,初始化动作只表示固件执行后的配置，不代表复位瞬间或掉电时电平,7dbaa0d70c2cd8673f8a59e41fb51d0091b6be482fb1568eba0be4543fd3656c
+gas_module.c,气体选择位按 A、B 顺序列示。U15 通道依次为 Y0、Y2、Y1、Y3,5d9e380a4f69e9dede245f985e2e047233dbe93a451b279895e1e468735361d8
+power_manager.c,三路电源、就绪及故障处理。测点表的设定和门限均非样机测量,3dc145e0ee7138e12ab4fbdc9454741908ccab48f6180f1bdc250896875d7545
+node_app.c,可选器件探测与采集；支持某协议不代表相应模块已装配,89b91b841a390ef55992a84f3dc24b8bbca0a2568bce0a4351835ff685711d27

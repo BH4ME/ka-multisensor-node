@@ -1,0 +1,194 @@
+{
+  "sha256": "de79859cdeebf274ff04b29ce6d3137dcaf73c2146130110840e21d5bd4744df",
+  "native_outline_mil": [
+    -2498.5512,
+    2157.4882,
+    4330.7087,
+    6299.2126,
+    393.7008
+  ],
+  "live_pours": 98,
+  "orphan_poured_skipped": 0,
+  "empty_pours": [],
+  "npth": 6,
+  "layers": [
+    {
+      "layer": 1,
+      "name": "TOP",
+      "tracks": 1683,
+      "pours": 70,
+      "sheet": "A5",
+      "drawing_width_mm": 110.00000098,
+      "drawing_height_mm": 160.00000003999997,
+      "islands": 102,
+      "void_paths": 121,
+      "thermal_spokes": 79,
+      "fills": 2,
+      "pads": 950,
+      "vias": 978
+    },
+    {
+      "layer": 15,
+      "name": "GND",
+      "tracks": 0,
+      "pours": 1,
+      "sheet": "A5",
+      "drawing_width_mm": 110.00000098,
+      "drawing_height_mm": 160.00000003999997,
+      "islands": 1,
+      "void_paths": 282,
+      "thermal_spokes": 83,
+      "pads": 52,
+      "vias": 978
+    },
+    {
+      "layer": 16,
+      "name": "PWR",
+      "tracks": 50,
+      "pours": 18,
+      "sheet": "A5",
+      "drawing_width_mm": 110.00000098,
+      "drawing_height_mm": 160.00000003999997,
+      "islands": 21,
+      "void_paths": 207,
+      "pads": 52,
+      "vias": 978
+    },
+    {
+      "layer": 17,
+      "name": "SIG_GND",
+      "tracks": 134,
+      "pours": 1,
+      "sheet": "A5",
+      "drawing_width_mm": 110.00000098,
+      "drawing_height_mm": 160.00000003999997,
+      "islands": 2,
+      "void_paths": 198,
+      "thermal_spokes": 83,
+      "pads": 52,
+      "vias": 978
+    },
+    {
+      "layer": 18,
+      "name": "GND2",
+      "tracks": 0,
+      "pours": 1,
+      "sheet": "A5",
+      "drawing_width_mm": 110.00000098,
+      "drawing_height_mm": 160.00000003999997,
+      "islands": 1,
+      "void_paths": 280,
+      "thermal_spokes": 83,
+      "pads": 52,
+      "vias": 978
+    },
+    {
+      "layer": 2,
+      "name": "BOTTOM",
+      "tracks": 431,
+      "pours": 7,
+      "sheet": "A5",
+      "drawing_width_mm": 110.00000098,
+      "drawing_height_mm": 160.00000003999997,
+      "islands": 8,
+      "void_paths": 137,
+      "thermal_spokes": 82,
+      "pads": 52,
+      "vias": 978
+    }
+  ],
+  "project": "KA_v2.8",
+  "pcb": "PCB_v2.8",
+  "assembly": {
+    "zoom": 2.0,
+    "labels": 296,
+    "all_required": 296,
+    "short_leaders": 194,
+    "min_font_pt": 6.12,
+    "missing_words": []
+  },
+  "details": {
+    "A   电池入口与选配电阻": {
+      "refs": [
+        "CN2",
+        "CN3",
+        "Q3",
+        "Q4",
+        "R228",
+        "R229",
+        "R230",
+        "R231",
+        "R232"
+      ],
+      "zoom": 4.5,
+      "labels": 22,
+      "all_required": 9,
+      "short_leaders": 4,
+      "min_font_pt": 7.685
+    },
+    "B   电池保护与温度监测": {
+      "refs": [
+        "C150",
+        "C151",
+        "C152",
+        "C153",
+        "R233",
+        "R234",
+        "R235",
+        "R236",
+        "R237",
+        "R238",
+        "R239",
+        "R240",
+        "U59",
+        "U60"
+      ],
+      "zoom": 6.5,
+      "labels": 14,
+      "all_required": 14,
+      "short_leaders": 4,
+      "min_font_pt": 13.964
+    },
+    "C   电量计采样": {
+      "refs": [
+        "C8",
+        "C9",
+        "C10",
+        "R11",
+        "R38",
+        "R39",
+        "U11"
+      ],
+      "zoom": 7.000000000000001,
+      "labels": 12,
+      "all_required": 7,
+      "short_leaders": 0,
+      "min_font_pt": 12.476
+    },
+    "D   串口开关与电源就绪信号": {
+      "refs": [
+        "C15",
+        "R227",
+        "U9"
+      ],
+      "zoom": 6.5,
+      "labels": 4,
+      "all_required": 3,
+      "short_leaders": 1,
+      "min_font_pt": 8.387
+    },
+    "E   两路传感器总线开关": {
+      "refs": [
+        "C16",
+        "R241",
+        "R242",
+        "U12"
+      ],
+      "zoom": 7.000000000000001,
+      "labels": 4,
+      "all_required": 4,
+      "short_leaders": 0,
+      "min_font_pt": 15.039
+    }
+  }
+}

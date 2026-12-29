@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ws302-reader"
+version = "2.8"
+description = "Cross-platform SenTec WS302 Modbus RTU sensor reader"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pyserial>=3.5",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6.0",
+]
+
+[project.scripts]
+ws302-reader = "ws302_reader.cli:main"
+ws302-reader-gui = "ws302_reader.gui:main"
+sensor-node-console = "host.node_console.cli:main"
+
+[tool.setuptools]
+packages = ["ws302_reader", "host", "host.node_console"]

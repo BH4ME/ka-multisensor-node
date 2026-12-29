@@ -1,0 +1,14 @@
+uart4_EXTRA_TX_0p_190R_25ns PM2
+Vsrc src 0 PULSE(0 3.3 5n 31.25n 31.25n 104135.41666666667n 208333.33333333334n)
+Rsrc src tx 30
+T1 tx 0 sa 0 z0=48.001081 td=268.664218p
+T2 sb 0 rx 0 z0=48.358771 td=267.799171p
+Csa sa 0 8.5p
+Rsw sa sb 190
+Csb sb 0 8.5p
+Cin rx 0 7p
+Rleak rx 0 10meg
+.save time v(rx)
+.options reltol=.0001 method=trap
+.tran 0.04n 160n 0 0.04n
+.end

@@ -1,0 +1,16 @@
+spi_NS_40R_0add_80d v2.8
+Vdrv src 0 PULSE(0 3.3 2n 10.0n 10.0n 115.0n 250.0n)
+Rdrv src drv 40
+Ca drv 0 0.4375645p
+Lb drv pre 2.393483527792233n
+Cb pre 0 0.4375645p
+Rs pre tx 0.01
+Tline tx 0 rx 0 z0=52.111395 td=323.577604p
+Vcc sup 0 3.3
+R24 sup rx 10000
+Cinput rx 0 8.3p
+Ri rx 0 10meg
+.save time v(rx) v(tx)
+.options reltol=.0001 method=trap
+.tran 0.02n 180.0n 0 0.02n
+.end

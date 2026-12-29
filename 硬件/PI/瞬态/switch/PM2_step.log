@@ -1,0 +1,40 @@
+LTspice 26.2.1 for Windows
+Circuit: .\PM2_step.cir
+Start Time: Sun Dec 13 20:40:29 2026
+Options:method=gear trtol=2 threads=1 plotwinsize=0 measdgt=12
+solver = Normal
+Maximum thread count: 1
+tnom = 27
+temp = 27
+method = Gear
+C22: Increased Cpar to 8e-14
+C23: Increased Cpar to 8e-14
+C24: Increased Cpar to 8e-14
+C25: Increased Cpar to 8e-14
+C26: Increased Cpar to 8e-14
+C27: Increased Cpar to 8e-14
+Cx8: Increased Cpar to 1e-14
+Cx14: Increased Cpar to 1e-14
+Cx17: Increased Cpar to 1e-14
+Cx19: Increased Cpar to 1e-14
+Cx24: Increased Cpar to 1e-14
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+dd: Emission coefficient, N=0.01, too small, this might lead to numerical problems.
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+.\PM2_step.cir
+.\TPS63061_TRANS.lib
+
+pg_start: V(tap5)=4.8361 AT 0.000916421542456
+pg_low: MIN(V(tap5))=4.86475753784 FROM 0.00164 TO 0.00192
+gas_low: MIN(V(u14))=4.83027982712 FROM 0.00164 TO 0.00192
+sps_low: MIN(V(u8))=4.8589630127 FROM 0.00164 TO 0.00192
+gas_high: MAX(V(u14))=5.00058031082 FROM 0.00164 TO 0.00205
+peak: MAX(I(R244))=0.824401497841 FROM 0.0009 TO 0.00205
+current: AVG(I(R244))=0.249453172097 FROM 0.00164 TO 0.00192
+peak_pre: MAX(V(out))=5.3452129364 FROM 0.00018 TO 0.0009
+
+Total elapsed time: 135.381 seconds.

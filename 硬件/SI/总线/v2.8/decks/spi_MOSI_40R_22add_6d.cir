@@ -1,0 +1,14 @@
+spi_MOSI_40R_22add_6d v2.8
+Vdrv src 0 PULSE(0 3.3 2n 0.75n 0.75n 124.25n 250.0n)
+Rdrv src drv 40
+Ca drv 0 0.642186p
+Lb drv pre 3.5127681020718935n
+Cb pre 0 0.642186p
+Rs pre tx 22
+Tline tx 0 rx 0 z0=52.297299 td=238.690361p
+Cinput rx 0 8.3p
+Ri rx 0 10meg
+.save time v(rx) v(tx)
+.options reltol=.0001 method=trap
+.tran 0.02n 180.0n 0 0.02n
+.end

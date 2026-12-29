@@ -1,0 +1,31 @@
+U54 budget / PM2 / high / 56 uF external nominal
+* Isolated turn-on test. Converter settled at 4.99 V after the ramp.
+V5 input 0 PWL(0 0 400u 4.99)
+Vgate gate 0 PWL(0 0 1100u 0 1120u 1)
+Bstart input y I=V(gate)*min(table(V(input,y),0,0,.03,.0001,.04,.1,.057,.2,.08,.3,.13,.5,.24,1),table(V(y),0,.25,.95,.25,5,1.3))
+Rseries y tap 29.35m
+Cstart tap 0 67.86000u Rser=30m
+Rpg tap 0 2192
+Bconsumer tap 0 I=.300*limit(V(tap)/3.0,0,1)
+* Separate shutdown test after an independent DC operating point.
+Vini init 0 5.34
+Ven en 0 PWL(0 1 999.99u 1 1000.01u 0)
+.model iso SW(Ron=1m Roff=1T Vt=.5)
+Sdis init pre en 0 iso
+Cpre pre 0 105.6u
+.model ch D(Ron=50m Roff=1T Vfwd=2m)
+Ddis pre mid ch
+Rdis mid tp5 29.35m
+Cdis tp5 0 67.86000u
+Rdivider tp5 0 2192
+B54 pre 0 I=0u*limit(V(pre)/2,0,1)
+B61 tp5 0 I=-0.5u*limit(V(tp5)/2,0,1)
+.tran 0 160m 0 20u
+.options method=gear threads=1 plotwinsize=0 measdgt=12
+.save V(tap) V(tp5) I(Rseries)
+.meas tran start5 FIND V(tap) AT=5m
+.meas tran settled MIN V(tap) FROM=95m TO=100m
+.meas tran peak MAX I(Rseries) FROM=1m TO=20m
+.meas tran pgdown WHEN V(tp5)=4.43652877 FALL=1
+.meas tran left FIND V(tp5) AT=151m
+.end

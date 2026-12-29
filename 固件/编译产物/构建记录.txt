@@ -1,0 +1,269 @@
+﻿2026-12-14    STM32U073CBT6    KA_v2.8    v2.8
+
+验证范围    空目录构建。主机测试 18/18，STOP2 配置检查 READY，ARM 编译与链接通过。未连接实物或烧录。
+固件版本    STATUS 载荷前三字节为 02 08 00，对应固件 2.8.0。通过主机测试校验。
+资源占用    应用 90,472 B / 112 KiB，RAM 13,208 B / 40 KiB。独立日志区 16 KiB 从 0x0801C000 开始。
+编译警告    主机诊断目标有 4 个未使用函数，STM32 HAL 有 1 个未使用形参。
+文件检查    用 arm-none-eabi-objcopy -I ihex -O binary 将 HEX 还原，结果与 BIN 逐字节一致。
+
+从 BIN 核对的文本
+sensor-node board=KA_v2.8 charge=disabled
+sensor-node USB CDC ready v2.8 board=KA_v2.8
+sensor-node firmware v2.8
+
+从固件目录运行
+powershell.exe -NoProfile -File .\build.ps1
+
+Windows PowerShell 5.1.19041.7802
+Python 3.11.4    CMake 与 CTest 3.20.5    Ninja 1.13.0
+主机    MSYS2 UCRT64 GCC 16.1.0，Debug
+目标    xPack Arm GNU GCC 15.2.1，MinSizeRel，Cortex-M0+
+
+SHA-256
+65436eb70adfde8d93a8f93885b8595cd324cedc0c404c9a24aaef05a9e0ceee  stm32u073_cubemx_sensor_node.bin
+04a5e8b3892d5906c1d03340f91b19a984c848ce5579cbcdb21f43bb8a3355a5  stm32u073_cubemx_sensor_node.hex
+a08e385ecd1b495b22d1f248aaef0c40143d8c7026249c461b541f74767069bc  stm32u073_cubemx_sensor_node.elf
+bbc71b957e7775a3323c469479a826be4fac0ec499a1b4ae52094bf64246d86a  stm32u073_cubemx_sensor_node.map
+
+构建输出
+本次用 -BuildDir P:\measure 指定新目录。W:、P: 为本机临时路径，普通构建无需指定。
+记录与 MAP 中的用户目录已替换为 %APPDATA%。其他构建输出保留原文。
+
+Build directory P:\measure
+STOP2 LPTIM1: READY
+- LPTIM1 uses an enabled LSI/LSE source
+- LPTIM1 internal counter and software trigger are configured
+- TIM6_DAC_LPTIM1_IRQn is enabled
+- LPTIM1 sleep clock contract is explicit
+-- The C compiler identification is GNU 16.1.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/msys64/ucrt64/bin/gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done
+-- Generating done
+-- Build files have been written to: P:/measure/pc
+[1/90] Building C object CMakeFiles/sensor_node_core.dir/src/node_config.c.obj
+[2/90] Building C object CMakeFiles/sensor_node_core.dir/src/bmp585.c.obj
+[3/90] Building C object CMakeFiles/sensor_node_core.dir/src/node_crypto.c.obj
+[4/90] Building C object CMakeFiles/bmp5_vendor.dir/vendor/bmp5/bmp5.c.obj
+[5/90] Building C object CMakeFiles/sensor_node_core.dir/src/node_chirpstack_telemetry.c.obj
+[6/90] Building C object CMakeFiles/sensor_node_core.dir/src/node_lorawan_fragment.c.obj
+[7/90] Building C object CMakeFiles/sensor_node_core.dir/src/debug_service.c.obj
+[8/90] Building C object CMakeFiles/sensor_node_core.dir/src/node_protocol.c.obj
+[9/90] Building C object CMakeFiles/sensor_node_core.dir/src/power_manager.c.obj
+[10/90] Building C object CMakeFiles/sensor_node_core.dir/src/ws302_modbus.c.obj
+[11/90] Building C object CMakeFiles/sensor_node_core.dir/src/sps30.c.obj
+[12/90] Building C object CMakeFiles/sensor_node_core.dir/src/sdp33.c.obj
+[13/90] Building C object CMakeFiles/sensor_node_core.dir/src/node_app.c.obj
+[14/90] Building C object CMakeFiles/sensor_node_core.dir/src/gas_module.c.obj
+[15/90] Building C object CMakeFiles/sensor_node_core.dir/src/bq25798.c.obj
+[16/90] Building C object CMakeFiles/sensor_node_core.dir/src/max17205.c.obj
+[17/90] Building C object CMakeFiles/sensor_node_core.dir/src/sht40.c.obj
+[18/90] Building C object CMakeFiles/sensor_node_core.dir/src/ina3221.c.obj
+[19/90] Building C object CMakeFiles/sensor_node_core.dir/src/rak3172_at.c.obj
+[20/90] Building C object CMakeFiles/sensor_node_core.dir/src/internal_flash.c.obj
+[21/90] Building C object CMakeFiles/sensor_node_core.dir/src/rak3172_lorawan.c.obj
+[22/90] Building C object CMakeFiles/sensor_node_core.dir/src/mx25r6435.c.obj
+[23/90] Building C object CMakeFiles/sensor_node_core.dir/src/nor_flash.c.obj
+[24/90] Building C object CMakeFiles/sensor_node_core.dir/src/board_port_stub.c.obj
+[25/90] Linking C static library libbmp5_vendor.a
+[26/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/bmp585.c.obj
+[27/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/node_config.c.obj
+[28/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/node_chirpstack_telemetry.c.obj
+[29/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/node_crypto.c.obj
+[30/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/node_lorawan_fragment.c.obj
+[31/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/node_protocol.c.obj
+[32/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/debug_service.c.obj
+[33/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/power_manager.c.obj
+[34/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/ws302_modbus.c.obj
+[35/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/sps30.c.obj
+[36/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/node_app.c.obj
+W:/src/node_app.c:124:12: warning: 'lorawan_rssi_transaction' defined but not used [-Wunused-function]
+  124 | static int lorawan_rssi_transaction(node_app_t *app, int32_t *rssi_dbm)
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+W:/src/node_app.c:87:12: warning: 'lorawan_send_encoded_frame' defined but not used [-Wunused-function]
+   87 | static int lorawan_send_encoded_frame(node_app_t *app,
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~
+W:/src/node_app.c:58:12: warning: 'lorawan_send_port_transaction' defined but not used [-Wunused-function]
+   58 | static int lorawan_send_port_transaction(node_app_t *app,
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+W:/src/node_app.c:31:12: warning: 'lorawan_join_transaction' defined but not used [-Wunused-function]
+   31 | static int lorawan_join_transaction(node_app_t *app, uint32_t timeout_ms)
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+[37/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/sdp33.c.obj
+[38/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/gas_module.c.obj
+[39/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/bq25798.c.obj
+[40/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/max17205.c.obj
+[41/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/ina3221.c.obj
+[42/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/sht40.c.obj
+[43/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/rak3172_at.c.obj
+[44/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/internal_flash.c.obj
+[45/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/rak3172_lorawan.c.obj
+[46/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/nor_flash.c.obj
+[47/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/mx25r6435.c.obj
+[48/90] Building C object CMakeFiles/sensor_node_core_skip_thp.dir/src/board_port_stub.c.obj
+[49/90] Building C object CMakeFiles/sensor_node_ina3221_tests.dir/tests/test_ina3221.c.obj
+[50/90] Linking C static library libsensor_node_core.a
+[51/90] Building C object CMakeFiles/sensor_node_max17205_tests.dir/tests/test_max17205.c.obj
+[52/90] Building C object CMakeFiles/sensor_node_sht40_tests.dir/tests/test_sht40.c.obj
+[53/90] Building C object CMakeFiles/sensor_node_gas_tests.dir/tests/test_gas_module.c.obj
+[54/90] Building C object CMakeFiles/sensor_node_ws302_tests.dir/tests/test_ws302.c.obj
+[55/90] Building C object CMakeFiles/sensor_node_hal_port_abi_tests.dir/tests/test_hal_port_abi.c.obj
+[56/90] Building C object CMakeFiles/sensor_node_bq25798_tests.dir/tests/test_bq25798.c.obj
+[57/90] Building C object CMakeFiles/sensor_node_schematic_contract_tests.dir/tests/test_schematic_contract.c.obj
+[58/90] Building C object CMakeFiles/sensor_node_core_tests.dir/tests/test_core.c.obj
+[59/90] Building C object CMakeFiles/sensor_node_sdp33_tests.dir/tests/test_sdp33.c.obj
+[60/90] Building C object CMakeFiles/sensor_node_sps30_tests.dir/tests/test_sps30.c.obj
+[61/90] Building C object CMakeFiles/sensor_node_power_manager_tests.dir/tests/test_power_manager.c.obj
+[62/90] Building C object CMakeFiles/sensor_node_rak3172_tests.dir/tests/test_rak3172_at.c.obj
+[63/90] Building C object CMakeFiles/sensor_node_lorawan_fragment_tests.dir/tests/test_node_lorawan_fragment.c.obj
+[64/90] Building C object CMakeFiles/sensor_node_chirpstack_telemetry_tests.dir/tests/test_chirpstack_telemetry.c.obj
+[65/90] Building C object CMakeFiles/sensor_node_rak3172_lorawan_tests.dir/tests/test_rak3172_lorawan.c.obj
+[66/90] Building C object CMakeFiles/sensor_node_stm32u073_board_tests.dir/tests/test_stm32u073_board.c.obj
+[67/90] Building C object CMakeFiles/sensor_node_stm32u073_board_tests.dir/tests/stm32_hal_mock/stm32_hal_mock.c.obj
+[68/90] Linking C static library libsensor_node_core_skip_thp.a
+[69/90] Building C object CMakeFiles/sensor_node_skip_thp_tests.dir/tests/test_diagnostic_skip_thp.c.obj
+[70/90] Building C object CMakeFiles/sensor_node_stm32u073_board_tests.dir/board/stm32u073/stm32u073_board.c.obj
+[71/90] Building C object CMakeFiles/sensor_node_app.dir/src/main.c.obj
+[72/90] Linking C executable sensor_node_ina3221_tests.exe
+[73/90] Linking C executable sensor_node_max17205_tests.exe
+[74/90] Linking C executable sensor_node_core_tests.exe
+[75/90] Linking C executable sensor_node_gas_tests.exe
+[76/90] Linking C executable sensor_node_sht40_tests.exe
+[77/90] Linking C executable sensor_node_ws302_tests.exe
+[78/90] Linking C executable sensor_node_hal_port_abi_tests.exe
+[79/90] Linking C executable sensor_node_bq25798_tests.exe
+[80/90] Linking C executable sensor_node_schematic_contract_tests.exe
+[81/90] Linking C executable sensor_node_power_manager_tests.exe
+[82/90] Linking C executable sensor_node_sdp33_tests.exe
+[83/90] Linking C executable sensor_node_sps30_tests.exe
+[84/90] Linking C executable sensor_node_rak3172_tests.exe
+[85/90] Linking C executable sensor_node_rak3172_lorawan_tests.exe
+[86/90] Linking C executable sensor_node_chirpstack_telemetry_tests.exe
+[87/90] Linking C executable sensor_node_lorawan_fragment_tests.exe
+[88/90] Linking C executable sensor_node_stm32u073_board_tests.exe
+[89/90] Linking C executable sensor_node_skip_thp_tests.exe
+[90/90] Linking C executable sensor_node_app.exe
+Internal ctest changing into directory: P:/measure/pc
+Test project P:/measure/pc
+      Start  1: sensor_node_ina3221_tests
+ 1/18 Test  #1: sensor_node_ina3221_tests ................   Passed    0.02 sec
+      Start  2: sensor_node_core_tests
+ 2/18 Test  #2: sensor_node_core_tests ...................   Passed    0.03 sec
+      Start  3: sensor_node_ws302_tests
+ 3/18 Test  #3: sensor_node_ws302_tests ..................   Passed    0.01 sec
+      Start  4: sensor_node_gas_tests
+ 4/18 Test  #4: sensor_node_gas_tests ....................   Passed    0.01 sec
+      Start  5: sensor_node_bq25798_tests
+ 5/18 Test  #5: sensor_node_bq25798_tests ................   Passed    0.01 sec
+      Start  6: sensor_node_max17205_tests
+ 6/18 Test  #6: sensor_node_max17205_tests ...............   Passed    0.01 sec
+      Start  7: sensor_node_schematic_contract_tests
+ 7/18 Test  #7: sensor_node_schematic_contract_tests .....   Passed    0.01 sec
+      Start  8: sensor_node_power_manager_tests
+ 8/18 Test  #8: sensor_node_power_manager_tests ..........   Passed    0.01 sec
+      Start  9: sensor_node_sps30_tests
+ 9/18 Test  #9: sensor_node_sps30_tests ..................   Passed    0.01 sec
+      Start 10: sensor_node_sdp33_tests
+10/18 Test #10: sensor_node_sdp33_tests ..................   Passed    0.01 sec
+      Start 11: sensor_node_sht40_tests
+11/18 Test #11: sensor_node_sht40_tests ..................   Passed    0.01 sec
+      Start 12: sensor_node_rak3172_tests
+12/18 Test #12: sensor_node_rak3172_tests ................   Passed    0.01 sec
+      Start 13: sensor_node_rak3172_lorawan_tests
+13/18 Test #13: sensor_node_rak3172_lorawan_tests ........   Passed    0.01 sec
+      Start 14: sensor_node_lorawan_fragment_tests
+14/18 Test #14: sensor_node_lorawan_fragment_tests .......   Passed    0.01 sec
+      Start 15: sensor_node_chirpstack_telemetry_tests
+15/18 Test #15: sensor_node_chirpstack_telemetry_tests ...   Passed    0.01 sec
+      Start 16: sensor_node_hal_port_abi_tests
+16/18 Test #16: sensor_node_hal_port_abi_tests ...........   Passed    0.01 sec
+      Start 17: sensor_node_stm32u073_board_tests
+17/18 Test #17: sensor_node_stm32u073_board_tests ........   Passed    0.01 sec
+      Start 18: sensor_node_skip_thp_tests
+18/18 Test #18: sensor_node_skip_thp_tests ...............   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 18
+
+Total Test time (real) =   0.21 sec
+-- The C compiler identification is GNU 15.2.1
+-- The ASM compiler identification is GNU
+-- Found assembler: %APPDATA%/xPacks/@xpack-dev-tools/arm-none-eabi-gcc/15.2.1-1.1.1/.content/bin/arm-none-eabi-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: %APPDATA%/xPacks/@xpack-dev-tools/arm-none-eabi-gcc/15.2.1-1.1.1/.content/bin/arm-none-eabi-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done
+-- Generating done
+-- Build files have been written to: P:/measure/arm
+[1/57] Building ASM object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Core/Startup/startup_stm32u073xx.s.obj
+[2/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Core/Src/system_stm32u0xx.c.obj
+[3/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Core/Src/stm32u0xx_it.c.obj
+[4/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Core/Src/stm32u0xx_hal_msp.c.obj
+[5/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Core/Src/main.c.obj
+[6/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Core/Src/stm32u073_peripherals.c.obj
+[7/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Core/Src/stm32u073_board_bindings.c.obj
+[8/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Core/Src/stm32u073_storage.c.obj
+[9/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Core/Src/stm32u073_usb_cdc_debug.c.obj
+[10/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal.c.obj
+[11/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_cortex.c.obj
+[12/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_dma.c.obj
+[13/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_dma_ex.c.obj
+[14/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_flash.c.obj
+[15/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_flash_ex.c.obj
+W:/board/stm32u073/cubemx/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_flash_ex.c: In function 'HAL_FLASHEx_EnableHDPProtection':
+W:/board/stm32u073/cubemx/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_flash_ex.c:772:47: warning: unused parameter 'Banks' [-Wunused-parameter]
+  772 | void HAL_FLASHEx_EnableHDPProtection(uint32_t Banks)
+      |                                      ~~~~~~~~~^~~~~
+[16/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_gpio.c.obj
+[17/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_i2c_ex.c.obj
+[18/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_pcd_ex.c.obj
+[19/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_pcd.c.obj
+[20/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_pwr.c.obj
+[21/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_lptim.c.obj
+[22/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_i2c.c.obj
+[23/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_pwr_ex.c.obj
+[24/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_rcc.c.obj
+[25/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_spi_ex.c.obj
+[26/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_rcc_ex.c.obj
+[27/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_uart_ex.c.obj
+[28/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_spi.c.obj
+[29/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_ll_usb.c.obj
+[30/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/bmp585.c.obj
+[31/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_uart.c.obj
+[32/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/bq25798.c.obj
+[33/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/max17205.c.obj
+[34/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/vendor/bmp5/bmp5.c.obj
+[35/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/ina3221.c.obj
+[36/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/debug_service.c.obj
+[37/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/gas_module.c.obj
+[38/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/internal_flash.c.obj
+[39/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/mx25r6435.c.obj
+[40/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/node_config.c.obj
+[41/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/node_crypto.c.obj
+[42/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/node_chirpstack_telemetry.c.obj
+[43/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/node_lorawan_fragment.c.obj
+[44/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/node_protocol.c.obj
+[45/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/power_manager.c.obj
+[46/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/node_app.c.obj
+[47/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/nor_flash.c.obj
+[48/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/sdp33.c.obj
+[49/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/rak3172_at.c.obj
+[50/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/sps30.c.obj
+[51/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/rak3172_lorawan.c.obj
+[52/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/sht40.c.obj
+[53/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/src/ws302_modbus.c.obj
+[54/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/board/stm32u073/stm32u073_node_runtime.c.obj
+[55/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/board/stm32u073/stm32u073_lptim1_stop.c.obj
+[56/57] Building C object CMakeFiles/stm32u073_cubemx_sensor_node.elf.dir/W_/board/stm32u073/stm32u073_board.c.obj
+[57/57] Linking C executable stm32u073_cubemx_sensor_node.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       90472 B       112 KB     78.89%
+  NODE_LOG_FLASH:         16 KB        16 KB    100.00%
+             RAM:       13208 B        40 KB     32.25%
+   text	   data	    bss	    dec	    hex	filename
+  89160	   1312	  28232	 118704	  1cfb0	P:/measure/arm/stm32u073_cubemx_sensor_node.elf
+Completed P:\measure

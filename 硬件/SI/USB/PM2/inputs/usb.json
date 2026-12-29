@@ -1,0 +1,112 @@
+{
+  "sha256": "2543adaed36cc1e7bf0c63e6005aea49afe6ddbd2756cbc143b641601ec230d0",
+  "method": "total 为整网 LINE 中心线合计和过孔总数。A、B、TVS 分别统计 MCU 至该焊盘的最短路径和跨层次数。未计孔壁、封装内走线和电气时延。",
+  "nets": {
+    "USB_1_P": {
+      "ports": {
+        "MCU": "U26.33",
+        "A": "USB2.A6",
+        "B": "USB2.B6",
+        "TVS": "U4.2"
+      },
+      "paths": {
+        "A": {
+          "mil": 2343.067814054806,
+          "hops": 2
+        },
+        "B": {
+          "mil": 2188.2145875961924,
+          "hops": 2
+        },
+        "TVS": {
+          "mil": 2178.781119040942,
+          "hops": 2
+        },
+        "total": {
+          "mil": 2430.0134684070604,
+          "hops": 3
+        }
+      },
+      "snap_mil": {
+        "U26.33": 0.0,
+        "USB2.A6": 0.0,
+        "USB2.B6": 0.0,
+        "U4.2": 0.0
+      },
+      "segments": 33,
+      "vias": 3
+    },
+    "USB_1_N": {
+      "ports": {
+        "MCU": "U26.32",
+        "A": "USB2.A7",
+        "B": "USB2.B7",
+        "TVS": "U30.2"
+      },
+      "paths": {
+        "A": {
+          "mil": 2343.0677957235634,
+          "hops": 2
+        },
+        "B": {
+          "mil": 2188.2145719351547,
+          "hops": 2
+        },
+        "TVS": {
+          "mil": 2346.0523822639507,
+          "hops": 2
+        },
+        "total": {
+          "mil": 2430.01345643393,
+          "hops": 3
+        }
+      },
+      "snap_mil": {
+        "U26.32": 0.0,
+        "USB2.A7": 0.0,
+        "USB2.B7": 0.0,
+        "U30.2": 0.0
+      },
+      "segments": 27,
+      "vias": 3
+    }
+  },
+  "lengths": [
+    {
+      "route": "total",
+      "plus_mm": 61.7223421,
+      "minus_mm": 61.72234179,
+      "abs_delta_mm": 3e-07,
+      "abs_delta_mil": 1.197e-05,
+      "plus_via_count": 3,
+      "minus_via_count": 3
+    },
+    {
+      "route": "A",
+      "plus_mm": 59.51392248,
+      "minus_mm": 59.51392201,
+      "abs_delta_mm": 4.7e-07,
+      "abs_delta_mil": 1.833e-05,
+      "plus_via_count": 2,
+      "minus_via_count": 2
+    },
+    {
+      "route": "B",
+      "plus_mm": 55.58065052,
+      "minus_mm": 55.58065013,
+      "abs_delta_mm": 4e-07,
+      "abs_delta_mil": 1.566e-05,
+      "plus_via_count": 2,
+      "minus_via_count": 2
+    },
+    {
+      "route": "TVS",
+      "plus_mm": 55.34104042,
+      "minus_mm": 59.58973051,
+      "abs_delta_mm": 4.24869009,
+      "abs_delta_mil": 167.27126322,
+      "plus_via_count": 2,
+      "minus_via_count": 2
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "project": "KA_v2.8",
+  "sha256": "de79859cdeebf274ff04b29ce6d3137dcaf73c2146130110840e21d5bd4744df",
+  "entities": {
+    "pad": 898,
+    "pth": 52,
+    "via": 978,
+    "pour": 102,
+    "track": 1683,
+    "fill": 2,
+    "spoke": 79
+  },
+  "checks": {
+    "EPRO2": {
+      "CSN": {
+        "passed": true,
+        "net": "GND",
+        "cut": "R11.2",
+        "source": "U11.4",
+        "expected": [
+          "U11.4",
+          "U11.6",
+          "U11.7",
+          "U11.13",
+          "U11.15",
+          "C8.1",
+          "C9.1",
+          "C10.1",
+          "R38.1",
+          "R39.1"
+        ],
+        "pre_connected": true,
+        "pre_external": 588,
+        "pre_vias": 399,
+        "post_local": 10,
+        "post_missing": [],
+        "post_smd": 0,
+        "post_pth": 0,
+        "post_vias": 0,
+        "wrong_net": [],
+        "post_mm2": 16.53881,
+        "contact_mil": 22.0,
+        "nearest_same_net_terminal": "V:6538b3782d7a4591",
+        "terminal_gap_mm": 2.1862,
+        "nearest_same_net_via": "V:6538b3782d7a4591",
+        "via_gap_mm": 2.1862,
+        "nearby_vias": []
+      },
+      "CSP": {
+        "passed": true,
+        "net": "VBAT-",
+        "cut": "R11.1",
+        "source": "U11.2",
+        "expected": [
+          "U11.2"
+        ],
+        "pre_connected": true,
+        "pre_external": 13,
+        "pre_vias": 12,
+        "post_local": 1,
+        "post_missing": [],
+        "post_smd": 0,
+        "post_pth": 0,
+        "post_vias": 0,
+        "wrong_net": [],
+        "post_mm2": 1.20674,
+        "contact_mil": 6.0,
+        "nearest_same_net_terminal": "V:0655ccfa8a161a87",
+        "terminal_gap_mm": 3.61105,
+        "nearest_same_net_via": "V:0655ccfa8a161a87",
+        "via_gap_mm": 3.61105,
+        "nearby_vias": []
+      }
+    },
+    "GTL": {
+      "CSN": {
+        "passed": true,
+        "net": "GND",
+        "cut": "R11.2",
+        "source": "U11.4",
+        "expected": [
+          "U11.4",
+          "U11.6",
+          "U11.7",
+          "U11.13",
+          "U11.15",
+          "C8.1",
+          "C9.1",
+          "C10.1",
+          "R38.1",
+          "R39.1"
+        ],
+        "pre_connected": true,
+        "pre_external": 588,
+        "pre_vias": 399,
+        "post_local": 10,
+        "post_missing": [],
+        "post_smd": 0,
+        "post_pth": 0,
+        "post_vias": 0,
+        "wrong_net": [],
+        "post_mm2": 16.53887,
+        "contact_mil": 22.0,
+        "nearest_same_net_terminal": "V:6538b3782d7a4591",
+        "terminal_gap_mm": 2.18608,
+        "nearest_same_net_via": "V:6538b3782d7a4591",
+        "via_gap_mm": 2.18608,
+        "nearby_vias": []
+      },
+      "CSP": {
+        "passed": true,
+        "net": "VBAT-",
+        "cut": "R11.1",
+        "source": "U11.2",
+        "expected": [
+          "U11.2"
+        ],
+        "pre_connected": true,
+        "pre_external": 13,
+        "pre_vias": 12,
+        "post_local": 1,
+        "post_missing": [],
+        "post_smd": 0,
+        "post_pth": 0,
+        "post_vias": 0,
+        "wrong_net": [],
+        "post_mm2": 1.20675,
+        "contact_mil": 6.0,
+        "nearest_same_net_terminal": "V:0655ccfa8a161a87",
+        "terminal_gap_mm": 3.61102,
+        "nearest_same_net_via": "V:0655ccfa8a161a87",
+        "via_gap_mm": 3.61102,
+        "nearby_vias": []
+      }
+    }
+  },
+  "gerber": "build2-fabrication.zip",
+  "gerber_sha256": "86d0fd78ce60b9caeb9c48664e6bd282261dcecbce79128b431c8949f1cef6c3",
+  "gtl_entities": {
+    "regions": 104,
+    "arcs": 3534,
+    "strokes": 1263,
+    "flashes": 1928,
+    "matched": 1928
+  },
+  "passed": true
+}

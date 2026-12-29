@@ -1,0 +1,24 @@
+# Local environments and outputs
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+build/
+dist/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+*.exe
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.local
+/KA_v*.zip
+/local/
+/联调/实测/

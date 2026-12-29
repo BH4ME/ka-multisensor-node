@@ -1,0 +1,14 @@
+spi_MISO_40R_0add_80d v2.8
+Vdrv src 0 PULSE(0 3.3 2n 10.0n 10.0n 115.0n 250.0n)
+Rdrv src drv 40
+Ca drv 0 0.0898465p
+Lb drv pre 0.49146067721726105n
+Cb pre 0 0.0898465p
+Rs pre tx 0.01
+Tline tx 0 rx 0 z0=52.297299 td=373.740189p
+Cinput rx 0 7.3p
+Ri rx 0 10meg
+.save time v(rx) v(tx)
+.options reltol=.0001 method=trap
+.tran 0.02n 180.0n 0 0.02n
+.end

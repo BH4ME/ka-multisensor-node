@@ -1,0 +1,9 @@
+﻿side,a,b,category,kind_a,kind_b,new_pair,center_mil,area_mil2
+1,C15,U15,silk/silk,silk,silk,False,"[-273.64, 6907.175]",47.0777
+1,C36,C62,silk/silk,silk,silk,False,"[-508.006, 5812.671]",37.4858
+1,C63,X1,silk/silk,silk,silk,False,"[-375.63, 5972.213]",0.262
+1,C64,X1,silk/silk,silk,silk,False,"[-394.357, 5972.255]",0.43
+1,C89,U41,silk/silk,silk,silk,False,"[-1358.786, 2574.88]",76.5102
+1,C91,U42,silk/silk,silk,silk,False,"[-1343.882, 3443.45]",25.0205
+1,L20,C52,silk/silk,silk,silk,False,"[-502.852, 3108.355]",63.2742
+1,C52,U47,silk/silk,silk,silk,False,"[-607.609, 3105.714]",116.9549

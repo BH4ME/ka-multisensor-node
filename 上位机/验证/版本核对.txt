@@ -1,0 +1,21 @@
+﻿KA v2.8    Windows x64
+
+从 Windows 读取版本资源
+程序    文件版本    产品版本    数值版本
+sensor-node-console-gui.exe    v2.8    v2.8    2.8.0.0
+sensor-node-console.exe    v2.8    v2.8    2.8.0.0
+ws302-reader-gui.exe    v2.8    v2.8    2.8.0.0
+ws302-reader.exe    v2.8    v2.8    2.8.0.0
+
+运行两个命令行程序
+sensor-node-console.exe --version
+sensor-node-console v2.8
+ws302-reader.exe --version
+ws302-reader v2.8
+ws302-reader.exe monitor --demo --samples 2 --interval 0.01 --json
+2 条模拟风速记录，均能解析为 JSON。
+
+从两个 GUI 程序读取 PyInstaller 内的应用模块，使用本机 Python、Tk 和 test_widgets.py 检查隐藏窗口。
+串口列表为空，禁止打开串口或建立网络连接。未测试 Windows 启动器及实板。
+Sensor Node Console v2.8 Disconnected, Serial USB, 115200 MQTT default: localhost
+WS302 Reader v2.8 Demo OK 0.000 m/s 0 deg

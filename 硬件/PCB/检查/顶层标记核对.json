@@ -1,0 +1,25 @@
+{
+  "count": 301,
+  "changed": 76,
+  "minimum_mil": {
+    "pad": 6.31,
+    "silk": 0.9,
+    "body": 9.19,
+    "text": 6.881,
+    "via": 0.671
+  },
+  "updated_minimum_mil": {
+    "pad": 8.958,
+    "silk": 0.9,
+    "body": 10.8,
+    "text": 7.052,
+    "via": 1.789
+  },
+  "hits": {
+    "pad": [],
+    "silk": [],
+    "body": [],
+    "text": [],
+    "via": []
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "source_sha256": "e48ddd01d474b4e5edf3b9ae3c13a479fa5e7d510cfaa8e4d7f114c28d5f9a7a",
+  "target_sha256": "125fce8b1585d696f6a2c544c06105fc5f14ad174c1457bbc879e0b15c5588a2",
+  "counts": {
+    "pcb_parts": 296,
+    "sch_parts": 296,
+    "pcb_pins": 947,
+    "sch_pins": 947,
+    "pcb_nets": 178,
+    "sch_nets": 178,
+    "property_updates": 0,
+    "footprints": 12,
+    "pin_actions": {
+      "keep": 947
+    },
+    "net_actions": {
+      "keep": 178
+    }
+  },
+  "add_parts": [],
+  "remove_parts": [],
+  "footprints": {
+    "TP1": {
+      "before": "1b8fcaf409053899_241b35f5abd54d1b",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 50 x 50",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP2": {
+      "before": "1b8fcaf409053899_96bfcf260a5c7dc2",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 40 x 40",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP3": {
+      "before": "1b8fcaf409053899_2edf18a20bee7732",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 50 x 50",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP4": {
+      "before": "1b8fcaf409053899_390e1f0090c82084",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 50 x 50",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP6": {
+      "before": "1b8fcaf409053899_bac5fa95d240c245",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 50 x 50",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP7": {
+      "before": "1b8fcaf409053899_7dff4490ecf3e168",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 50 x 50",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP8": {
+      "before": "1b8fcaf409053899_fdf97a2307764489",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 50 x 50",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP9": {
+      "before": "1b8fcaf409053899_8222feab38a983ef",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 45 x 45",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP10": {
+      "before": "1b8fcaf409053899_2676c84c04f7fb37",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 50 x 50",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP11": {
+      "before": "1b8fcaf409053899_a33712a8c7b5dc60",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 40 x 40",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP12": {
+      "before": "1b8fcaf409053899_bac5fa95d240c245",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 50 x 50",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    },
+    "TP13": {
+      "before": "1b8fcaf409053899_bac5fa95d240c245",
+      "after": "a52e13e171301699",
+      "old_name": "Test-Point-0.5mm",
+      "new_name": "Test-Point-0.5mm",
+      "geometry_checked": true,
+      "pcb_pads_mil": "1 x ELLIPSE 50 x 50",
+      "schematic_pads_mil": "1 x ELLIPSE 19.685 x 19.685"
+    }
+  },
+  "same_geometry": {
+    "U5": "Equal pad, mask and hole geometry; compare local pour connection mode separately",
+    "U7": "Equal pad, mask and hole geometry; compare local pour connection mode separately"
+  },
+  "update_properties": {},
+  "native_pads": {
+    "checked": true,
+    "physical_pads": 950,
+    "unique_pins": 947,
+    "repeated_numbers": {
+      "U7.3": 4
+    },
+    "exported_missing_on_board": [],
+    "discrepancies": [],
+    "export_match": true
+  },
+  "aliases": {},
+  "pads": {},
+  "pin_changes": [],
+  "net_changes": [],
+  "connectivity_match": true,
+  "match": false
+}

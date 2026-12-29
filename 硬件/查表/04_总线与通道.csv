@@ -1,0 +1,17 @@
+﻿接口,位号,对象,I²C 七位地址或串行设置,主控端口,板上通路,电源或主干,选通与限制,固件文件名
+I²C1,U22,BQ25798,0x6B,PB6、PB7,U22.14、15,常供主干,CHG_ENABLE 保持低；R206 不装,bq25798.h
+I²C1,U11,MAX17205,0x36 / NVM 0x0B,PB6、PB7,R7、R6 分别接 U11.11、12,常供主干,R11 低边 10 mΩ，CSP 接 VBAT−，CSN 接 GND,max17205.h
+I²C1,U25,BMP585,先 0x47 后 0x46,PB6、PB7,U25.1、2,TP8,SDO 拉高，初始化按固件探测顺序,bmp585.h / vendor/bmp5/bmp5_defs.h
+I²C1,U61,INA3221,0x40,PB6、PB7,U61.6、7,L3 后端,A0 接地，WARNING、CRITICAL、PV 未接,ina3221.h
+I²C1,FPC2,扩展,SHT40 探测 0x44,PB6、PB7,FPC2.3、2,TP8,固件支持可选湿度计，原理图未确认其装配,sht40.h / src/node_app.c
+I²C2,U8,SPS30,0x69,PB10、PB11,U12.2、15 → U8.3、2,TP5,PF0 高接通，PF1 低。SEL 经 R21 下拉,sps30.h
+I²C2,U28,SDP33,0x21,PB10、PB11,U12.10、7 → U28.5、8,TP10,PF1 高接通，PF0 低。U28.9 ADDR 接地,sdp33.h
+USART1,TP14,调试输出,115200 8N1,PA9,TP14.1,L3 后端,无主控接收线,stm32u073_peripherals.c
+USART2,U1,RAK3172,115200 8N1,PA2、PA3,U1.1、2,TP8,U1.12 RF 为空，模组自带 IPEX 接口,stm32u073_peripherals.c
+USART3,CN1,WS302,9600 8E1，地址 1,PB8、PB9、PB1,U9 → U6 → R18、R20 → CN1,TP6 / TP9,PB1 共用 DE 与 /RE。电源就绪前 PB8、PB9 高阻,ws302_modbus.h / stm32u073_peripherals.c
+UART4,U14,CO,9600 8N1，地址 1（配置后）,PA0、PA1,U15.1 → U14.4，U14.5 → U15.12,TP5,A / PA15 = 0，B / PA8 = 0。PB15 高时换路，低时接通。核实模块后再启用,gas_module.h / src/gas_module.c
+UART4,U17,NO₂,9600 8N1，地址 1（配置后）,PA0、PA1,U15.2 → U17.4，U17.5 → U15.15,TP5,A / PA15 = 0，B / PA8 = 1。PB15 高时换路，低时接通。核实模块后再启用,gas_module.h / src/gas_module.c
+UART4,U19,SO₂,9600 8N1，地址 1（配置后）,PA0、PA1,U15.5 → U19.4，U19.5 → U15.14,TP5,A / PA15 = 1，B / PA8 = 0。PB15 高时换路，低时接通。核实模块后再启用,gas_module.h / src/gas_module.c
+UART4,U24,备用,9600 8N1，地址 1（配置后）,PA0、PA1,U15.4 → U24.4，U24.5 → U15.11,TP5,A / PA15 = 1，B / PA8 = 1。PB15 高时换路，低时接通。核实模块后再启用,gas_module.h / src/gas_module.c
+SPI1,U29,MX25R6435F,4 MHz，模式 0,PA4、PA5、PA6、PA7,R248、R246、R249、R247,TP8,按 CS、SCK、MISO、MOSI 排列，U29.2 为 MISO 源端,stm32u073_peripherals.c
+USB FS,USB2,USB 设备,CDC,PA11、PA12、PB0,USB2 A7 / B7，A6 / B6,L3 后端,PB0 检测 VBUS。主板需单独供电,stm32u073_usb_cdc_debug.c

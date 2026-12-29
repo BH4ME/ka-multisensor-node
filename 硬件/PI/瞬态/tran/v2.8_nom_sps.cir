@@ -1,0 +1,190 @@
+Power integrity: nom sps / all voltages relative to local return
+* battery + contacts + BMS + switch + PMIC battery path
+Vbat bat 0 6.4
+Lbat bat sys 250n Rser=0.12
+Ipmic sys 0 2m
+.model path5 D(Ron=0.135 Roff=1T Vfwd=0.009)
+.model path3 D(Ron=0.08 Roff=1T Vfwd=0.02)
+.options plotwinsize=0 threads=1 measdgt=12 reltol=.0002
+C35 sys 0 7u Rser=20m Lser=1n
+C53 sys 0 7u Rser=20m Lser=1n
+C54 sys 0 7u Rser=20m Lser=1n
+C55 sys 0 7u Rser=20m Lser=1n
+C56 sys 0 7u Rser=20m Lser=1n
+C57 sys 0 0.08u Rser=30m Lser=1n
+Lw46vin sys vin46 10.496n Rser=9.36378m
+C65 vin46 0 7u Rser=20m Lser=1n
+C118 vin46 0 7u Rser=20m Lser=1n
+C119 vin46 0 7u Rser=20m Lser=1n
+Lw47vin sys vin47 15.392n Rser=13.4883m
+C52 vin47 0 7u Rser=20m Lser=1n
+C127 vin47 0 7u Rser=20m Lser=1n
+C128 vin47 0 7u Rser=20m Lser=1n
+Lw53vin sys vin53 13.088n Rser=11.5473m
+C49 vin53 0 7u Rser=20m Lser=1n
+C136 vin53 0 7u Rser=20m Lser=1n
+C137 vin53 0 7u Rser=20m Lser=1n
+E46 e46 0 VALUE={5.02+.02*(V(vin46)-6.4)}
+Rdc46 e46 i46 10m
+Lreg46 i46 j46 700n
+Rhf46 i46 j46 0.34
+Vsense46 j46 n46 0
+Fload46 vin46 0 Vsense46 0.8715278
+C121 n46 0 15.4u Rser=20m Lser=1n
+C122 n46 0 15.4u Rser=20m Lser=1n
+C123 n46 0 15.4u Rser=20m Lser=1n
+C124 n46 0 15.4u Rser=20m Lser=1n
+D52 n46 aon path5
+Lw12in aon f12 9.92n Rser=11.3047m
+RdcB12 f12 bf12 50m
+Lbead12 bf12 vin20 400n
+Rloss12 bf12 vin20 440
+C88 vin20 0 3.29u Rser=20m Lser=1n
+Lw16in aon f16 10.784n Rser=12.2752m
+RdcB16 f16 bf16 50m
+Lbead16 bf16 vin42 400n
+Rloss16 bf16 vin42 440
+C92 vin42 0 3.29u Rser=20m Lser=1n
+E20 e20 0 VALUE={3.3+.02*(V(vin20)-5)}
+Rdc20 e20 i20 10m
+Lreg20 i20 j20 320n
+Rhf20 i20 j20 0.26
+Vsense20 j20 n20 0
+Fload20 vin20 0 Vsense20 0.7333333
+C87 n20 0 7u Rser=20m Lser=1n
+D50 n20 logic path3
+Lwrak logic lora 17.12n Rser=32.1006m
+Lwaux lora aux 7.904n Rser=21.8917m
+C13 aux 0 0.08u Rser=30m Lser=1n
+C28 aux 0 0.08u Rser=30m Lser=1n
+C29 aux 0 0.08u Rser=30m Lser=1n
+C30 aux 0 0.08u Rser=30m Lser=1n
+C32 aux 0 0.08u Rser=30m Lser=1n
+C33 aux 0 0.7u Rser=20m Lser=1n
+Lw85com lora j85 0.256032n Rser=1.7255m
+Lw85 j85 p85 0.383646n Rser=1.52091m
+Lw156com j85 j156 0.073152n Rser=0.493m
+C85 p85 0 0.08u Rser=30m Lser=1n
+Lw156 j156 p156 0.690454n Rser=2.58513m
+C156 p156 0 7u Rser=20m Lser=1n
+Lwmcu lora l3in 8.768n Rser=21.0094m
+RdcB3 l3in bf3 50m
+Lbead3 bf3 mcu 400n
+Rloss3 bf3 mcu 440
+C4 mcu 0 0.08u Rser=30m Lser=1n
+C5 mcu 0 0.08u Rser=30m Lser=1n
+C6 mcu 0 0.08u Rser=30m Lser=1n
+C7 mcu 0 0.08u Rser=30m Lser=1n
+C36 mcu 0 0.7u Rser=20m Lser=1n
+C62 mcu 0 3.29u Rser=20m Lser=1n
+C67 mcu 0 0.08u Rser=30m Lser=1n
+C68 mcu 0 0.08u Rser=30m Lser=1n
+C69 mcu 0 0.08u Rser=30m Lser=1n
+C70 mcu 0 0.08u Rser=30m Lser=1n
+C71 mcu 0 0.08u Rser=30m Lser=1n
+C72 mcu 0 0.08u Rser=30m Lser=1n
+Lwum mcu monitor 21.728n Rser=116.439m
+C16 monitor 0 0.08u Rser=30m Lser=1n
+C145 monitor 0 0.08u Rser=30m Lser=1n
+C146 monitor 0 0.08u Rser=30m Lser=1n
+C147 monitor 0 0.08u Rser=30m Lser=1n
+C149 monitor 0 0.08u Rser=30m Lser=1n
+C154 monitor 0 0.08u Rser=30m Lser=1n
+Irak lora 0 5.22m
+Iflash aux 0 0.1m
+Imcu mcu 0 4m
+Imonitor monitor 0 PULSE(0.05m 1.5m 20u 1.0u 1.0u 80u 1m)
+E53 e53 0 VALUE={5.02+.02*(V(vin53)-6.4)}
+Rdc53 e53 i53 10m
+Lreg53 i53 j53 700n
+Rhf53 i53 j53 0.34
+Vsense53 j53 n53 0
+Fload53 vin53 0 Vsense53 0.8715278
+C139 n53 0 15.4u Rser=20m Lser=1n
+C140 n53 0 15.4u Rser=20m Lser=1n
+C141 n53 0 15.4u Rser=20m Lser=1n
+C142 n53 0 15.4u Rser=20m Lser=1n
+Vdip n53 ab PWL(0 0 30u 0 32u 0 72u 0 74u 0)
+D54 ab p5 path5
+Lpath5 p5 m5 2n Rser=9.15m
+R244 m5 tap5 20.2m
+* R244 load-side to SPS30 branch and four gas positions
+Lw5s tap5 j5 3.97728n Rser=8.93482m
+Lw5a j5 p26 2.63808n Rser=8.88953m
+Lw5b p26 p27 0.658368n Rser=2.2185m
+Lw5c p27 u8 2.22106n Rser=7.48428m
+Lw5d j5 j17 19.656n Rser=44.1565m
+Lw5e j17 u17 2.48314n Rser=5.57828m
+Lw5f u17 p23 2.41546n Rser=8.13935m
+Lw5g j17 u24 15.0274n Rser=32.483m
+Lw5h u24 p25 2.27318n Rser=7.65994m
+Lw5i u24 u19 15.8311n Rser=61.418m
+Lw5j u19 p24 2.06928n Rser=6.97284m
+Lw5k u19 p22 12.4998n Rser=47.8534m
+Lw5m p22 u14 2.15683n Rser=7.26787m
+C22 p22 0 3.29u Rser=20m Lser=1n
+C23 p23 0 3.29u Rser=20m Lser=1n
+C24 p24 0 3.29u Rser=20m Lser=1n
+C25 p25 0 3.29u Rser=20m Lser=1n
+C26 p26 0 0.08u Rser=30m Lser=1n
+C27 p27 0 3.29u Rser=20m Lser=1n
+Cx8 u8 0 10n Rser=80m Lser=1.5n
+Cx14 u14 0 10n Rser=80m Lser=1.5n
+Cx17 u17 0 10n Rser=80m Lser=1.5n
+Cx19 u19 0 10n Rser=80m Lser=1.5n
+Cx24 u24 0 10n Rser=80m Lser=1.5n
+R213 tap5 cmp5 1960
+R214 cmp5 0 232
+Iina5 tap5 0 27u
+Ipm u8 0 PULSE(10m 115m 20u 1.0u 1.0u 80u 1m)
+Ig14 u14 0 0m
+Ig17 u17 0 0m
+Ig19 u19 0 0m
+Ig24 u24 0 0m
+.tran 0 160u 0 4n
+.save V(sys) V(vin53) V(aon) V(lora) V(mcu) V(tap5) V(u8) V(u14) V(u17) V(u19) V(u24)
+.meas tran sys_pre FIND V(sys) AT=19u
+.meas tran sys_min MIN V(sys) FROM=20u TO=140u
+.meas tran sys_plateau AVG V(sys) FROM=85u TO=95u
+.meas tran sys_max MAX V(sys) FROM=20u TO=140u
+.meas tran vin53_pre FIND V(vin53) AT=19u
+.meas tran vin53_min MIN V(vin53) FROM=20u TO=140u
+.meas tran vin53_plateau AVG V(vin53) FROM=85u TO=95u
+.meas tran vin53_max MAX V(vin53) FROM=20u TO=140u
+.meas tran aon_pre FIND V(aon) AT=19u
+.meas tran aon_min MIN V(aon) FROM=20u TO=140u
+.meas tran aon_plateau AVG V(aon) FROM=85u TO=95u
+.meas tran aon_max MAX V(aon) FROM=20u TO=140u
+.meas tran lora_pre FIND V(lora) AT=19u
+.meas tran lora_min MIN V(lora) FROM=20u TO=140u
+.meas tran lora_plateau AVG V(lora) FROM=85u TO=95u
+.meas tran lora_max MAX V(lora) FROM=20u TO=140u
+.meas tran mcu_pre FIND V(mcu) AT=19u
+.meas tran mcu_min MIN V(mcu) FROM=20u TO=140u
+.meas tran mcu_plateau AVG V(mcu) FROM=85u TO=95u
+.meas tran mcu_max MAX V(mcu) FROM=20u TO=140u
+.meas tran tap5_pre FIND V(tap5) AT=19u
+.meas tran tap5_min MIN V(tap5) FROM=20u TO=140u
+.meas tran tap5_plateau AVG V(tap5) FROM=85u TO=95u
+.meas tran tap5_max MAX V(tap5) FROM=20u TO=140u
+.meas tran u8_pre FIND V(u8) AT=19u
+.meas tran u8_min MIN V(u8) FROM=20u TO=140u
+.meas tran u8_plateau AVG V(u8) FROM=85u TO=95u
+.meas tran u8_max MAX V(u8) FROM=20u TO=140u
+.meas tran u14_pre FIND V(u14) AT=19u
+.meas tran u14_min MIN V(u14) FROM=20u TO=140u
+.meas tran u14_plateau AVG V(u14) FROM=85u TO=95u
+.meas tran u14_max MAX V(u14) FROM=20u TO=140u
+.meas tran u17_pre FIND V(u17) AT=19u
+.meas tran u17_min MIN V(u17) FROM=20u TO=140u
+.meas tran u17_plateau AVG V(u17) FROM=85u TO=95u
+.meas tran u17_max MAX V(u17) FROM=20u TO=140u
+.meas tran u19_pre FIND V(u19) AT=19u
+.meas tran u19_min MIN V(u19) FROM=20u TO=140u
+.meas tran u19_plateau AVG V(u19) FROM=85u TO=95u
+.meas tran u19_max MAX V(u19) FROM=20u TO=140u
+.meas tran u24_pre FIND V(u24) AT=19u
+.meas tran u24_min MIN V(u24) FROM=20u TO=140u
+.meas tran u24_plateau AVG V(u24) FROM=85u TO=95u
+.meas tran u24_max MAX V(u24) FROM=20u TO=140u
+.end

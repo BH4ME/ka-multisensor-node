@@ -1,0 +1,14 @@
+uart3_TX_0p_2R_2ns v2.8
+Vsrc src 0 PULSE(0 3.3 5n 2.5n 2.5n 104164.16666666667n 208333.33333333334n)
+Rsrc src tx 30
+T1 tx 0 sa 0 z0=48.358771 td=216.128894p
+T2 sb 0 rx 0 z0=48.358771 td=221.776774p
+Csa sa 0 1.65p
+Rsw sa sb 2
+Csb sb 0 1.65p
+Cin rx 0 7p
+Rleak rx 0 10meg
+.save time v(rx)
+.options reltol=.0001 method=trap
+.tran 0.04n 160n 0 0.04n
+.end
